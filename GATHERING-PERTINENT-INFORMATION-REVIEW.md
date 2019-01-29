@@ -132,3 +132,65 @@ As you can see, even with an Arduino Uno, we can build an unbeatable algorithm f
 
 
 
+SIMON SAYS MEMORY GAME
+
+In this Instructable I'll show you how to put together a very simple Simon Says Game using an Arduino Micro Controller. I first started this project back in 2010 and haven't picked it up again since. Much has changed in the world of Arduino ever since so some updates where need and will be discussed in a later step.
+
+First we will cover how to set up the components on a breadboard. Then we will cover the Code used and how it all works. Then i'll show you how you can modify the code to customize the game to your liking.
+
+Materials Needed:
+Arduino (I used a Nove) 
+Bread Board 
+Jumper Wires 
+4 different colored LEDs 
+4 100 Ohm Resistors 
+4 Push Buttons 
+Small Speaker 
+This is a very simple project that any first time Arduino developer can do. Teaching you how to implement multiple buttons and LEDs as well as adding sound to a project. 
+
+
+
+For this setup we will be taking advantage of the internal pull up resistors that the Adruino Nove and newer have built in.
+
+First you'll want to lay out your buttons on the bottom section of your Breadboard. We'll tie one lead of the buttons directly to ground. The other lead will be wired to the Arduino's Digital pins 2, 3, 4, and 5. I ran a wire to the top half of the board to keep the wires running from the board to the Arduino out of the way. 
+
+Now we want to lay out the LEDs above the buttons. We'll plug the LEDs in with the switches so the Cathode is on the same strip as the side of the button that is tied to ground. Well arrange it so the Anode plugs in off to the side of the button. Now we'll take out 100 Ohm resistor and put it inline with the Anodeto the top section of the breadboard. Now we can connect a wire from the resistor to the Arduino.  The LEDs will be using Digital pins 8, 9, 10, and 11. So make sure the buttons and LED are lined up as follows: 
+Button on pin 2 with LED on pin 8 
+Button on pin 3 with LED on pin 9 
+Button on pin 4 with LED on pin 10 
+Button on pin 5 with LED on pin 11 
+Finally we connect the Speaker so that the black wire is to ground and the red wire is on pin 12 through. You can add a 10K potentiometer in line with the 1K resistor to give yourself a volume control. But i found the speaker is just load enough as is. Lets not forget to supply a ground wire between the Arduino and the breadboard. 
+
+
+The sketch was originally made by Robert Spann back in 2009. I used an earlier version of his sketch since i didn't like the way he integrated sound in later versions of the sketch. To give the game sound i decided to use the Tone.h Library. The Library hasn't been updated since the release of Arduino 1.0, so i went ahead and updated it to be compatible with Arduino 1.0. In doing so i cut out any backwards compatibility with older IDEs. So if your running an older version of the IDE then used the link in the next step to download the original library. I've attached a copy of the updated library on this page. So be sure to download it and place it in your Arduino/Libraries folder or the sketch will not compile under Arduino 1.0
+
+
+For information about the tone library you can check out the creators wiki page about the library.
+http://code.google.com/p/rogue-code/wiki/ToneLibraryDocumentation
+
+Basically how the sounds work is the Library creates a square wave of the specified frequency. You define what notes you want played in the start of the sketch. You also need to define how long each note will be played. The picture shows what notes the library is able to generate. 
+
+You can change any of the Notes and duration times to create whatever bit of music you want to have played. The duration times i played around with till they sounded right to me. But the duration of 100 amounts to an 1/8 note, 200 is a quarter note, 300 is basically a dotted quarter note, 400 a half note and 500 a dotted half note. The unit plays through the tune pretty fast but you can control the speed by placing a delay in the loop that plays the tune. If you change the number of notes used in any of the tunes you'll need to update the section where the tune is played.
+
+
+We use a For() statement to run a loop through the tune we want to play. In the "for (int thisNote = 0; thisNote < 13; thisNote ++) {" line the number 13 referes to the number of notes in the tune. The code starts at the first note and generates the tone for the specified duration. While its doing that the code is lighting a corresponding LED depending on what note it is at in the sequence. So you can go in and change which LED is lighted under what note to make the lights dance as you see fit. The delay placed after turning off the LEDs controls the tempo of the music. In this case when the 13th note has been played the program moves on.
+
+The main body of the sketch (void loop()) is where the program reads the randomly generated array and starts blinking the LEDS and playing a note. Any notes you redefine there need to be duplicated in the void input() so the same note is played back when you hit the buttons.
+
+The tone played when you miss the sequence i kept as a simple 2 note tone that looped a couple of times. You will find that in the void fail() section of the sketch.
+
+
+
+ 
+
+So there you have it. An easy to build and easy to customize Simon Says game for your Arduino. I hope you learned something new here. Feel free to expand on it and make it your own. I look forward to seeing any variations you may have on the game. I'd especially like to see any finished products you might produce.
+
+
+TRUTH OR DARE
+
+https://www.youtube.com/watch?v=5Wkp-4IVOkU
+
+https://www.youtube.com/watch?v=sQBhkfdfMsA
+
+https://www.youtube.com/watch?v=gJ1dVj1G8UE
+
