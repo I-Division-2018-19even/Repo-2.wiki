@@ -185,15 +185,24 @@ The cost of the project is very low. It is only 15$.
 
 The display offers a resolution of 320x240 pixels and it comes as a shield which makes the connection with Arduino extremely easy. As you can see, the display uses almost all of the digital and analog pins of the Arduino Uno. When using this shield we are left with only 2 digital pins and 1 analog pin for our projects. Fortunately, the display works fine with the Arduino Mega as well, so we when we need more pins we can use the Arduino Mega instead of the Arduino Uno. Unfortunately this display does not work with the Arduino Due or the Wemos D1 ESP8266 board. Another advantage of the shield is that it offers a micro SD slot which is very easy to use.
 
+![](https://cdn.instructables.com/FVJ/K9J5/J20P6H9O/FVJK9J5J20P6H9O.LARGE.jpg?auto=webp&width=415&crop=3:2)
+
 After connecting the screen to the Arduino Uno, we can load the code and we are ready to play. 
 At first, we press the “Start Game” button and the game starts. The Arduino plays first. We can then play our move simply by touching the screen. The Arduino then plays its move and so on. The player who succeeds in placing three of their marks in a horizontal, vertical, or diagonal row wins the game. When the game is over, the Game Over screen appears. We can then press the play again button to start the game again. 
 The Arduino is very good at this game. It will win most of the games, or if you are a very good player the game will end in a draw. I intentionally designed this algorithm to make some mistakes in order to give the human player a chance to win. By adding two more lines to the code of the game, we can make the Arduino impossible to lose the game. But how can a 2$ chip, the Arduino CPU, beat the human brain? Is the program we developed smarter than the human brain?
 
 
+![](https://cdn.instructables.com/FWY/BU05/J20PCE1R/FWYBU05J20PCE1R.LARGE.jpg?auto=webp&width=600&crop=3:2)
+
+![](https://cdn.instructables.com/FI6/1GEG/J20PCE34/FI61GEGJ20PCE34.LARGE.jpg?auto=webp&width=600&crop=3:2)
+
 The computer always plays first. This decision alone, makes the game much easier for the Arduino to win. The first move is always a corner. The, second move for the Arduino is also a random corner from the remaining without caring about the player move at all. From this point on, the Arduino first checks if the player can win in the next move and blocks that move. If the player can’t win in a single move, it plays a corner move if it is available or a random one from the remaining. That’s it, this simple algorithm can beat the human player every time or at the worst case scenario the game will result in a draw. This is not the best tic tac toe game algorithm, but one of the simplest.
+
+
 This algorithm can be implemented in Arduino easily, because the Tic Tac Toe game is very simple, and we can easily analyze it and solve it. If we design the game tree we can discover some winning strategies and easily implement them in code or we can let the CPU compute the game tree in real time and chose the best move by itself. Of course, the algorithm we use in this game is very simple, because the game is very simple. If we try to design a winning algorithm for chess, even if we use the fastest computer we can’t compute the game tree in a thousand years! For games like this, we need another approach, we need some Artificial Intelligence algorithms and of course huge processing power. More on this in a future video.
 
 Let’s take a quick look at the code of the project. We need three libraries in order the code to compile. 
+
 Modified Adafruit TFTLCD: http://educ8s.tv/arduino-touch-screen-tutorial
 Adafruit GFX: https://github.com/adafruit/Adafruit-GFX-Library
 Touchscreen: https://github.com/adafruit/Touch-Screen-Library
@@ -202,15 +211,18 @@ As you can see, even a simple game like this, require more than 600 lines of cod
 
 If yes we block that move, most of the times. We don’t block all the moves in order to give the human player a chance to win. Can you find which moves are not blocked? After blocking the move, we play a remaining corner, or a random move. You can study the code, and implement your own unbeatable algorithm easily. As always you can find the code of the project attached on this instructable.
 
+![](https://cdn.instructables.com/FVJ/K9J5/J20P6H9O/FVJK9J5J20P6H9O.LARGE.jpg)
+
+
 As you can see, even with an Arduino Uno, we can build an unbeatable algorithm for simple games. This project is great, because it is easy to build, and at the same time a great introduction to Artificial intelligence and game programming. I will try to build some more advanced projects with Artificial Intelligence in the future using the more powerful Raspberry Pi so stay tuned! I would love to hear your opinion about this project.
 
 
 
-SIMON SAYS MEMORY GAME
+                                              SIMON SAYS MEMORY GAME
 
-In this Instructable I'll show you how to put together a very simple Simon Says Game using an Arduino Micro Controller. I first started this project back in 2010 and haven't picked it up again since. Much has changed in the world of Arduino ever since so some updates where need and will be discussed in a later step.
+First we will cover how to set up the components on a breadboard. Then we will cover the Code used and how it all works. Then we can modify the code to customize the game to our liking.
 
-First we will cover how to set up the components on a breadboard. Then we will cover the Code used and how it all works. Then i'll show you how you can modify the code to customize the game to your liking.
+https://www.instructables.com/id/Arduino-Simon-Says/
 
 Materials Needed:
 Arduino (I used a Nove) 
@@ -221,6 +233,15 @@ Jumper Wires
 4 Push Buttons 
 Small Speaker 
 This is a very simple project that any first time Arduino developer can do. Teaching you how to implement multiple buttons and LEDs as well as adding sound to a project. 
+
+![](https://cdn.instructables.com/FA5/NY84/GYR36LIB/FA5NY84GYR36LIB.LARGE.jpg?auto=webp&width=400)
+
+
+![](https://cdn.instructables.com/FVU/OG3K/GYUY0O2C/FVUOG3KGYUY0O2C.LARGE.jpg?auto=webp&width=400)
+
+
+![](https://cdn.instructables.com/FQA/D63B/GYQFN0LN/FQAD63BGYQFN0LN.LARGE.jpg?auto=webp&width=400)
+
 
 
 
