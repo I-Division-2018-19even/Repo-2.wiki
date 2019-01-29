@@ -7,7 +7,7 @@ This device — which is known as the Useless Machine, and more rarely as the Le
 
 
 
-##Arduino Controlled Pinball Machine
+## Arduino Controlled Pinball Machine
 
 A standard sized pinball machine made using parts from the home store and pinball supply houses. The game play is controlled by an Arduino.
 
@@ -183,7 +183,7 @@ http://www.actionpinball.com/parts.php?item=077-5030-00
 Wiring of all of these is basically the same and was mentioned in the Arduino section. 
 
 
-# # # # TIC TAC TOE
+# TIC TAC TOE
 
 As you can see, we are using a touch screen and we are playing against the computer. A simple game like Tic Tac Toe is is a great introduction to game programming and Artificial Intelligence. Even though we won’t be using any Artificial Intelligence Algorithms in this game, we will understand why Artificial Intelligence Algorithms are required in more complex games.
 
@@ -236,7 +236,7 @@ As you can see, even with an Arduino Uno, we can build an unbeatable algorithm f
 
 
 
-                                              SIMON SAYS MEMORY GAME
+#SIMON SAYS MEMORY GAME
 
 First we will cover how to set up the components on a breadboard. Then we will cover the Code used and how it all works. Then we can modify the code to customize the game to our liking.
 
@@ -305,7 +305,7 @@ https://youtu.be/YSUjbtdV54g
 So there you have it. An easy to build and easy to customize Simon Says game for your Arduino. I hope you learned something new here. Feel free to expand on it and make it your own. I look forward to seeing any variations you may have on the game. I'd especially like to see any finished products you might produce.
 
 
-# # # # TRUTH OR DARE
+# TRUTH OR DARE
 
 https://www.youtube.com/watch?v=5Wkp-4IVOkU
 
