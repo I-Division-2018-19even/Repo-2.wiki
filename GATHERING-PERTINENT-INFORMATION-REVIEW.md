@@ -46,6 +46,11 @@ The Case
 The case is made from oak faced plywood bought at the home store. All the dimensions in this document are in inches. The front and back panels are 20H x 23W. The side panels are 20H x 47L. The pieces were cut with mitered edges and connected using a biscuit joiner and wood glue. Pocket screws and glue would have also worked. The machine is going to take a lot of abuse so it needs to be strong. Before joining it together, I also cut a ¾” dado 1 inch up from the bottom. Do not glue the shelf. It needs to float to allow for expansion and contraction. The shelf was used to hold the main power supply and the power supply for the decorative LED light mounted under the lid. The playing surface is 22w x 42L. Note that it is significantly shorter than the cabinet. This gives us about 3 inches in front to pass wires up to the flipper buttons and to the LED lights. It also gives room for the ball plunger mechanism. The playing surface simply rests on some small wooden blocks screwed to the sides about 4 inches below the top of the case. To get at the guts of the machine, I simply open the lid, remove the playing field and flip it over.
 
 
+![](https://hackster.imgix.net/uploads/image/file/112729/DSCN0390.JPG?auto=compress%2Cformat&w=740&h=555&fit=max)
+
+
+
+
 The case and the playing surface are all built at right angles. The pitch of the game is provided by the legs as shown by this side view. Pinball machines can have angles from as little as 1 to up to 7 degrees. The higher the angle the faster the game. Since I wasn’t sure what angle I was going to need, I designed the legs to be adjustable. The legs themselves are wooden and available at most home stores. I then drilled a hole 12 inches deep in the end of each leg using an auger bit. At the bottom end I used to a two component epoxy to insert a 3/8 inch tee nut. Be careful not to get any glue on the threads or where it will block the hole you drilled. I then inserted a 12 inch 3/8 inch thread rod into the leg and I threaded a nut onto the rod. I then attached a leveling foot to the end. The leveling foot and tee nuts we got at the links below. 
 http://www.mscdirect.com/product/details/40610032
 http://www.mscdirect.com/product/details/67300962
@@ -57,6 +62,9 @@ The Lid
 
 
 The lid frame is made out of oak and is the same out dimension as the cabinet. The top and sides are 1.5 inches wide, while the bottom is 5 inches wide. The extra width on the bottom is used to hide the gap between the playing field and the cabinet. A dado was run down the inner edge of the frame pieces to hold the Plexiglas cover. I used Plexiglas instead of glass because it is lighter, safer and easier to cut. The lid was put together using pocket screws. I did this so that I could take it apart in case the Plexiglas ever needed replacing. I also mounted a strip of colorful LED lights under the lid for decorative purposes. Finally, I mounted the lid to the case using a piano hinge that I recessed into both the lid and the case.
+
+
+![](https://hackster.imgix.net/uploads/image/file/112730/DSCN0378.JPG?auto=compress%2Cformat&w=740&h=555&fit=max)
 
 
 Arduino
@@ -166,7 +174,7 @@ http://www.actionpinball.com/parts.php?item=077-5030-00
 Wiring of all of these is basically the same and was mentioned in the Arduino section. 
 
 
-tic tac toe
+# # # # TIC TAC TOE
 
 As you can see, we are using a touch screen and we are playing against the computer. A simple game like Tic Tac Toe is is a great introduction to game programming and Artificial Intelligence. Even though we won’t be using any Artificial Intelligence Algorithms in this game, we will understand why Artificial Intelligence Algorithms are required in more complex games.
 
@@ -211,7 +219,8 @@ As you can see, even a simple game like this, require more than 600 lines of cod
 
 If yes we block that move, most of the times. We don’t block all the moves in order to give the human player a chance to win. Can you find which moves are not blocked? After blocking the move, we play a remaining corner, or a random move. You can study the code, and implement your own unbeatable algorithm easily. As always you can find the code of the project attached on this instructable.
 
-![](https://cdn.instructables.com/FVJ/K9J5/J20P6H9O/FVJK9J5J20P6H9O.LARGE.jpg)
+
+![](https://cdn.instructables.com/FE4/RXF4/J20P6H9A/FE4RXF4J20P6H9A.LARGE.jpg?auto=webp&width=415&crop=3:2)
 
 
 As you can see, even with an Arduino Uno, we can build an unbeatable algorithm for simple games. This project is great, because it is easy to build, and at the same time a great introduction to Artificial intelligence and game programming. I will try to build some more advanced projects with Artificial Intelligence in the future using the more powerful Raspberry Pi so stay tuned! I would love to hear your opinion about this project.
@@ -260,6 +269,10 @@ Finally we connect the Speaker so that the black wire is to ground and the red w
 The sketch was originally made by Robert Spann back in 2009. I used an earlier version of his sketch since i didn't like the way he integrated sound in later versions of the sketch. To give the game sound i decided to use the Tone.h Library. The Library hasn't been updated since the release of Arduino 1.0, so i went ahead and updated it to be compatible with Arduino 1.0. In doing so i cut out any backwards compatibility with older IDEs. So if your running an older version of the IDE then used the link in the next step to download the original library. I've attached a copy of the updated library on this page. So be sure to download it and place it in your Arduino/Libraries folder or the sketch will not compile under Arduino 1.0
 
 
+![](https://cdn.instructables.com/F9V/2B0B/GYQESKOP/F9V2B0BGYQESKOP.LARGE.jpg?auto=webp)
+
+
+
 For information about the tone library you can check out the creators wiki page about the library.
 http://code.google.com/p/rogue-code/wiki/ToneLibraryDocumentation
 
@@ -268,6 +281,8 @@ Basically how the sounds work is the Library creates a square wave of the specif
 You can change any of the Notes and duration times to create whatever bit of music you want to have played. The duration times i played around with till they sounded right to me. But the duration of 100 amounts to an 1/8 note, 200 is a quarter note, 300 is basically a dotted quarter note, 400 a half note and 500 a dotted half note. The unit plays through the tune pretty fast but you can control the speed by placing a delay in the loop that plays the tune. If you change the number of notes used in any of the tunes you'll need to update the section where the tune is played.
 
 
+![](https://cdn.instructables.com/FEZ/MFOS/GYQESKT4/FEZMFOSGYQESKT4.LARGE.jpg?auto=webp&width=933)
+
 We use a For() statement to run a loop through the tune we want to play. In the "for (int thisNote = 0; thisNote < 13; thisNote ++) {" line the number 13 referes to the number of notes in the tune. The code starts at the first note and generates the tone for the specified duration. While its doing that the code is lighting a corresponding LED depending on what note it is at in the sequence. So you can go in and change which LED is lighted under what note to make the lights dance as you see fit. The delay placed after turning off the LEDs controls the tempo of the music. In this case when the 13th note has been played the program moves on.
 
 The main body of the sketch (void loop()) is where the program reads the randomly generated array and starts blinking the LEDS and playing a note. Any notes you redefine there need to be duplicated in the void input() so the same note is played back when you hit the buttons.
@@ -275,13 +290,13 @@ The main body of the sketch (void loop()) is where the program reads the randoml
 The tone played when you miss the sequence i kept as a simple 2 note tone that looped a couple of times. You will find that in the void fail() section of the sketch.
 
 
-
+https://youtu.be/YSUjbtdV54g
  
 
 So there you have it. An easy to build and easy to customize Simon Says game for your Arduino. I hope you learned something new here. Feel free to expand on it and make it your own. I look forward to seeing any variations you may have on the game. I'd especially like to see any finished products you might produce.
 
 
-TRUTH OR DARE
+# # # # TRUTH OR DARE
 
 https://www.youtube.com/watch?v=5Wkp-4IVOkU
 
