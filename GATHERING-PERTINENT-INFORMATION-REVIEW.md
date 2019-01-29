@@ -46,11 +46,11 @@ Hardware components
   9)LED Lamps
 
 
-Arduino Controlled Pinball Machine
+# Arduino Controlled Pinball Machine
 
 Building an Arduino controlled pinball machine requires a combination of woodworking, mechanical, electronic and programming skills. This document will provide a description of how this machine was built.We used a spare piece plywood to prototype every component before installing in the actual machine. This will save you a lot of grief in the long run.
 
-The Case
+## The Case
 
 The case is made from oak faced plywood bought at the home store. All the dimensions in this document are in inches. The front and back panels are 20H x 23W. The side panels are 20H x 47L. The pieces were cut with mitered edges and connected using a biscuit joiner and wood glue. Pocket screws and glue would have also worked. The machine is going to take a lot of abuse so it needs to be strong. Before joining it together, I also cut a ¾” dado 1 inch up from the bottom. Do not glue the shelf. It needs to float to allow for expansion and contraction. The shelf was used to hold the main power supply and the power supply for the decorative LED light mounted under the lid. The playing surface is 22w x 42L. Note that it is significantly shorter than the cabinet. This gives us about 3 inches in front to pass wires up to the flipper buttons and to the LED lights. It also gives room for the ball plunger mechanism. The playing surface simply rests on some small wooden blocks screwed to the sides about 4 inches below the top of the case. To get at the guts of the machine, I simply open the lid, remove the playing field and flip it over.
 
@@ -67,7 +67,7 @@ Table leg mounting plates were simply screwed to the bottom shelf and the legs s
 The electric cord comes from a power strip that I attached to the back of the machine. Everything gets plugged in there, so that one switch turns everything on or off. The USB cable is there, so that I can reprogram the Arduino board without having to remove the playing field. 
 
 
-The Lid
+## The Lid
 
 
 The lid frame is made out of oak and is the same out dimension as the cabinet. The top and sides are 1.5 inches wide, while the bottom is 5 inches wide. The extra width on the bottom is used to hide the gap between the playing field and the cabinet. A dado was run down the inner edge of the frame pieces to hold the Plexiglas cover. I used Plexiglas instead of glass because it is lighter, safer and easier to cut. The lid was put together using pocket screws. I did this so that I could take it apart in case the Plexiglas ever needed replacing. I also mounted a strip of colorful LED lights under the lid for decorative purposes. Finally, I mounted the lid to the case using a piano hinge that I recessed into both the lid and the case.
@@ -76,7 +76,7 @@ The lid frame is made out of oak and is the same out dimension as the cabinet. T
 ![](https://hackster.imgix.net/uploads/image/file/112730/DSCN0378.JPG?auto=compress%2Cformat&w=740&h=555&fit=max)
 
 
-Arduino
+## Arduino
 
 
 The Arduino Mega 2560 basically does four things. It determines when switches are activated, it turns lights on or off accordingly, it keeps track of the scoring, and it displays the score and ball number on a small LCD. Most of the wiring is pretty simple. For example, the targets are connected to one of the Arduino’s digital inputs and to the ground. The input is configured using a statement as shown below.
@@ -85,7 +85,7 @@ When the code detects that the input has changed from high to low, it knows that
 The only complication in this is from the Pop Bumpers. The rollover switches and targets used in this game all get their power from the Arduino. The Pop Bumpers get theirs from a separate 25 volt power supply as they need more juice than the Arduino can supply. The Pop Bumpers do have a switch activates them, but I can’t read it directly because of the high voltage. Consequently, I first send the output from the Pop Bumper switch to a voltage divider. An example of a voltage divider can be found in the link below.
 
 
-Voltage Divider
+## Voltage Divider
 
 
 Once through the voltage divider, the voltage is reduced to 5 volts and the Arduino can handle it. I found out that I got less false readings with these if I used the Analog inputs, since the voltage dividers seem to always leak some current. With the Analog inputs, I could check that a threshold was exceeded so that I could easily separate a signal from noise. 
@@ -95,14 +95,14 @@ Finally, I used the Arduino to display the score and ball number.
 The attached wiring diagram shows how one of each of the major components was wired. The diagram would be too confusing if they were all displayed.
 
 
-Power Supply
+## Power Supply
 
 
 To power the pinball components, I went with a 24 volt power supply. This unit had plenty of power for the flippers and the sidekicks. It is a little weak for the pop bumpers. You may wish to use a stronger power supply for these. If you do, you will have to make your own voltage dividers, since I could only find ones that had a maximum of 25 volts. Information about how to make a voltage divider can be found here.
 Rather than connect everything directly to the power supply, I ran wires from it to a pair of bus bars than I mounted onto the underside of the playing field. This made it a lot easier to connect the different components. You can see one of the bus bars in the second picture in the Slingshot section. They are available at the home store in the electrical department.
 
 
-Ball Shooter or Plunger
+## Ball Shooter or Plunger
 
 
 The ball shooter or plunger was purchased at the following link
@@ -110,7 +110,7 @@ http://www.marcospecialties.com/pinball-parts/B-12445
 A hole needs to be drilled through the front of the case for the plunger to pass through. It is then screwed into the inside of the case. Great care has to be done to make sure that the plunger is properly aligned with the playing field. Place a straight edge on the playing field and mark the point where it hits the inside of the case. Then go up enough so that the middle of the plunger is equal in height to half the height of the pinball. (Pinballs are 1 and 1/16 inches in size and are available at Pinball.)
 
 
-Playing Field
+## Playing Field
 
 
 The playing field is made out of ¼ inch birch faced plywood. To make the game more decorative, I bought a picture from the Nasa link below.
@@ -118,7 +118,7 @@ http://hubblesite.org/gallery/printshop/ps35/
 I first sprayed the plywood with contact adhesive and then laminated the poster onto it. I then turned it over and trimmed it to size.
 
 
-Flippers
+## Flippers
 
 
 The flippers were purchased at the link below.
@@ -133,7 +133,7 @@ n addition to the flipper mechanism, you will need a flipper bat, flipper switch
 
 
 
-Slingshots
+## Slingshots
 
 ![](https://hackster.imgix.net/uploads/image/file/112732/DSCN0374.JPG?auto=compress%2Cformat&w=740&h=555&fit=max)
 
@@ -145,7 +145,7 @@ A full slingshot assembly can be found here. You will also need pins and the rub
 The first picture also shows some metal rails next to the flipper bats. I could not find a place to buy the rails, so I made them. I used some chrome steel wire that I found in the home store. It was used to mark lawns when they’ve been sprayed with insecticide. I cut and bent the wire. I then drilled holes in the playing field and epoxied the rails in place.
 
 
-Pop Bumpers
+## Pop Bumpers
 
 ![](https://hackster.imgix.net/uploads/image/file/112734/DSCN0376.JPG?auto=compress%2Cformat&w=740&h=555&fit=max)
 
@@ -192,13 +192,12 @@ https://youtu.be/vXuttFxP_to
 
 Developing games for Arduino is not easy and requires a lot of time. But we can build some simple games for Arduino because it is fun and it will allow us to explore some more advanced programming topics, like Artificial intelligence. It is a great learning experience and at the end you will have a nice game for the kids!
 
-the parts needed in order to build this project are the following:
+## The parts needed in order to build this project are the following:
 An Arduino Uno 
 A 2.8” Touch Screen 
 
 ![](https://cdn.instructables.com/F8X/LSG1/J20P6HB0/F8XLSG1J20P6HB0.LARGE.jpg?auto=webp&crop=3:2)
 
-The cost of the project is very low. It is only 15$.
 
 The display offers a resolution of 320x240 pixels and it comes as a shield which makes the connection with Arduino extremely easy. As you can see, the display uses almost all of the digital and analog pins of the Arduino Uno. When using this shield we are left with only 2 digital pins and 1 analog pin for our projects. Fortunately, the display works fine with the Arduino Mega as well, so we when we need more pins we can use the Arduino Mega instead of the Arduino Uno. Unfortunately this display does not work with the Arduino Due or the Wemos D1 ESP8266 board. Another advantage of the shield is that it offers a micro SD slot which is very easy to use.
 
@@ -236,20 +235,21 @@ As you can see, even with an Arduino Uno, we can build an unbeatable algorithm f
 
 
 
-#SIMON SAYS MEMORY GAME
+
+# ARDUINO SIMON SAYS MEMORY GAME
 
 First we will cover how to set up the components on a breadboard. Then we will cover the Code used and how it all works. Then we can modify the code to customize the game to our liking.
 
 https://www.instructables.com/id/Arduino-Simon-Says/
 
-Materials Needed:
-Arduino (I used a Nove) 
-Bread Board 
-Jumper Wires 
-4 different colored LEDs 
-4 100 Ohm Resistors 
-4 Push Buttons 
-Small Speaker 
+## Materials Needed:
+1.Arduino (I used a Nove) 
+2.Bread Board 
+3.Jumper Wires 
+4.4 different colored LEDs 
+5.4 100 Ohm Resistors 
+6.4 Push Buttons 
+7.Small Speaker 
 This is a very simple project that any first time Arduino developer can do. Teaching you how to implement multiple buttons and LEDs as well as adding sound to a project. 
 
 ![](https://cdn.instructables.com/FA5/NY84/GYR36LIB/FA5NY84GYR36LIB.LARGE.jpg?auto=webp&width=400)
