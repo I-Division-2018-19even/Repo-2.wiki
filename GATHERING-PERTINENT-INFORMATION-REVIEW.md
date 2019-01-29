@@ -6,6 +6,7 @@ This device — which is known as the Useless Machine, and more rarely as the Le
 ![Earlier useless machine](https://static01.nyt.com/images/2016/09/04/magazine/04lor/04mag-04lor-t_CA0-jumbo.jpg?quality=90&auto=webp)
 
 
+
 ##Arduino Controlled Pinball Machine
 
 A standard sized pinball machine made using parts from the home store and pinball supply houses. The game play is controlled by an Arduino.
