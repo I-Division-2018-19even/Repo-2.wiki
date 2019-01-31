@@ -1,4 +1,5 @@
 # PROBLEM DEFINITION
+
 SL.NO|QUESTION|ANSWER|CATEGORY
 -|-|-|-
 1|How will the machine be used (Entertainment/Learning)?|For entertainment|Objective
@@ -60,7 +61,7 @@ Portable|0|0|0|-|0
 
 3.Should have less human interaction
 
-## PROBLRM DEFINITION VERSION 1.3
+## PROBLEM DEFINITION VERSION 1.3
 "Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable.It's weight should not exceed 3kg.It's cost should not exceed RS.3500.It should be able to atleast entertain 15 employees at one time.The mechanism involved should be such that it will aid in stress relieving by playing music or games with less human interaction as this is to be used for employee's entertainment"
 
 
