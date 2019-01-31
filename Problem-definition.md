@@ -1,17 +1,19 @@
 # PROBLEM DEFINITION
 SL.NO|QUESTION|ANSWER|CATEGORY
 -|-|-|-
-1|How will the machine be used (Entertainment/Learning)?|For entertainment|objective
-2|what shape and materials can the machine be made of?|It should be made of harmless components|objective
-3|What age group of employees is a targeted user?|It should be suitable for the age of 25 to 40|objective
-4|What does useless mean?|Machine which should operate in leisure |objective
-5|What other features are expected?|It should aid in stress relieving,portable,user-friendly|objective
-6|Whats the maximum weight that the machine must weigh?|Weight should not exceed 3kg|constraint
-7|How much can it cost?|Cost should in the range of RS.3000 to RS.4000|constraint
-8|What can be the size of the machine?|It should be portable|constraint
-9|What entertainment is expected for employees?|It can be in the form of music,game etc|funtion
-10|How should the device interact with employee?|There should not be more human interaction as it is to be used in for stress relieving|function
-11|How should the machine be able to function|It should atleast be able to entertain 20 employees|function
+1|How will the machine be used (Entertainment/Learning)?|For entertainment|Objective
+2|what shape and materials can the machine be made of?|It should be made of harmless components|Objective
+3|What age group of employees is a targeted user?|It should be suitable for the age of 25 to 40|Objective
+4|What other features are expected?|It should aid in stress relieving,user-friendly,affordable|Objective
+5|What can be the size of the machine?|It should be portable|Objective
+6|What's the maximum weight that the machine must weigh?|Weight should not exceed 3kg|Constraint
+7|How much can it cost?|Cost should in the range of RS.3000 to RS.4000|Constraint
+8|How should the machine be able to function|It should atleast be able to entertain 15 employees|Constraint
+9|What entertainment is expected for employees?|It can be in the form of music,game etc|Funtion
+10|How should the device interact with employee?|There should not be more human interaction as it is to be used in for stress relieving|Function
+11||What does useless mean?|Machine which should operate in liesure |Function
+
+
 
 # REQUIREMENT TABLE FROM SURVEY
 SL.NO|OBSERVATION FROM LIT.SURVEY|REQUIREMENTS
@@ -23,21 +25,44 @@ SL.NO|OBSERVATION FROM LIT.SURVEY|REQUIREMENTS
 5|
 
 # PAIR-WISE COMPARISION CHART
-OBJECTIVES|Entertainment|Cost efficient|User friendly|Portable|Score
+OBJECTIVES|Entertainment|Affordable|User friendly|Portable|Score
 -|-|-|-|-|-
-Entertainment|-|1|0|1|2
-Cost efficient|0|-|0|1|1
-User friendly|1|1|-|1|3
+Entertainment|-|1|1|1|3
+Affordable|0|-|0|1|1
+User friendly|0|1|-|1|2
 Portable|0|0|0|-|0
 
 # LIST OF OBJECTIVES
+1.Entertainment
+
+2.User friendly
+
+3.Affordable
+
+4.Portable
+
 ## PROBLEM DEFINITION VERSION 1.1
+"Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable."
 
 # LIST OF CONTRAINTS
-## PROBLEM DDEFINITION VERSION 1.2
-# LIST OF FUNCTIONS
-## PROBLRM DEFINITION VERSION 1.3
+1.Maximum weight
 
+2.Expenditure
+
+3.No. of people it can entertain
+
+## PROBLEM DDEFINITION VERSION 1.2
+"Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable.It's weight should not exceed 3kg.It's cost should not exceed RS.3500.It should be able to atleast entertain 15 employees at one time."
+
+# LIST OF FUNCTIONS
+1.It should aid for stress relieving
+
+2.It should play music,play game etc
+
+3.Should have less human interaction
+
+## PROBLRM DEFINITION VERSION 1.3
+"Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable.It's weight should not exceed 3kg.It's cost should not exceed RS.3500.It should be able to atleast entertain 15 employees at one time.The mechanism involved should be such that it will aid in stress relieving by playing music or games with less human interaction as this is to be used for employee's entertainment"
 
 
 
