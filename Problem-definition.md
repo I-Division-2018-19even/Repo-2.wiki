@@ -11,18 +11,17 @@ SL.NO|QUESTION|ANSWER|CATEGORY
 8|How should the machine be able to function|It should atleast be able to entertain 15 employees|Constraint
 9|What entertainment is expected for employees?|It can be in the form of music,game etc|Funtion
 10|How should the device interact with employee?|There should not be more human interaction as it is to be used in for stress relieving|Function
-11||What does useless mean?|Machine which should operate in liesure |Function
+11|What does useless mean?|Machine which should operate in liesure |Function
 
 
 
 # REQUIREMENT TABLE FROM SURVEY
 SL.NO|OBSERVATION FROM LIT.SURVEY|REQUIREMENTS
 -|-|-
-1|
-2|
-3|
-4|
-5|
+1|Based on the weight of the existing music speakers and gamig zone|The weight of the machine should not exceed 3kg
+2|Based on the cost of competing products in the market|Cost of the machine should not exceed RS.4000
+3|As company employees will be in stress the possible aid can be|Less human interaction and more entertainment
+4|As company consists people in large masses|It should be able to atleast entertain 15 employees at one time
 
 # PAIR-WISE COMPARISION CHART
 OBJECTIVES|Entertainment|Affordable|User friendly|Portable|Score
