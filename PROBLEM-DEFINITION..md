@@ -4,7 +4,7 @@ SL.NO|QUESTION|ANSWER|CATEGORY
 -|-|-|-
 1|How will the machine be used (Entertainment/Learning)?|For entertainment|Objective
 2|what shape and materials can the machine be made of?|It should be made of harmless components|Objective
-3|What age group of employees is a targeted user?|It should be suitable for the age of 25 to 40|Objective
+3|What age group of employees is a targeted user?|It should be suitable for the age of 25 to 55|Objective
 4|What other features are expected?|It should aid in stress relieving,user-friendly,affordable|Objective
 5|What can be the size of the machine?|It should be portable|Objective
 6|What's the maximum weight that the machine must weigh?|Weight should not exceed 3kg|Constraint
@@ -52,7 +52,7 @@ Portable|0|0|0|-|0
 3.No. of people it can entertain
 
 ## PROBLEM DEFINITION VERSION 1.2
-"Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable.It's weight should not exceed 3kg. It's cost should not exceed RS.3500.It should be able to at least entertain 15 employees at one time."
+"Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to at least entertain 15 employees at one time."
 
 # LIST OF FUNCTIONS
 1.It should aid for stress relieving
@@ -62,7 +62,7 @@ Portable|0|0|0|-|0
 3.Should not have more human interaction
 
 ## PROBLEM DEFINITION VERSION 1.3
-"Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable.It's weight should not exceed 3kg. It's cost should not exceed RS.3500.It should be able to at least entertain 15 employees at one time.The mechanism involved should be such that it will aid in stress relieving by playing music or games with not much human interaction as this is to be used for employee's entertainment"
+"Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to at least entertain 15 employees at one time.The mechanism involved should be such that it will aid in stress relieving by playing music or games with not much human interaction as this is to be used for employee's entertainment"
 
 
 
