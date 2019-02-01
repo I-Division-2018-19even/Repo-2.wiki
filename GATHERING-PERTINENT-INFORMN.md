@@ -1,5 +1,5 @@
 
-# ROCK PAPER AND SCIC
+# ROCK PAPER AND SCISSORS
 
 ![](https://cdn.instructables.com/FNR/LPW6/JAMTYRHQ/FNRLPW6JAMTYRHQ.LARGE.jpg?auto=webp)
 
