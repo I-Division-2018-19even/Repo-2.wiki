@@ -15,11 +15,18 @@ SL.NO|SOURCES
 
 ### 1)LEAVE ME ALONE BOX-ADVANCED USELESS MACHINE
 
-![](https://cdn.instructables.com/FHX/LWV8/IF4IMQQG/FHXLWV8IF4IMQQG.LARGE.jpg?auto=webp&crop=3:2)
+![](http://cdn.wonderfulengineering.com/wp-content/uploads/2015/03/most-useless-machine.jpg)
 
 Fig 1:LEAVE ME ALONE BOX[1]
 
-#### VIDEO LINK: https://youtu.be/QDWSbA0mdQk 
+#### VIDEO LINKS: 
+
+https://youtu.be/m_WUz52Uoc4
+
+https://youtu.be/A4-nrhCzzew
+
+https://youtu.be/bna_5w5bhY4
+
 
 #### SOURCE OF INFORMATION: https://www.instructables.com/id/Advanced-useless-machine/ 
 
@@ -181,7 +188,7 @@ SL.NO|MATERIALS
 
 
 
-## EXISTING SOLUTIONS TO THE PROBLEMS
+## EXISTING SOLUTIONS TO THE NEED PROBLEMS
 
 ### 1)FIDGET CUBE
 
@@ -244,7 +251,7 @@ SL.NO|COMPONENTS|MECHANISM PRINCIPLE IDENTIFIED|LINKS
 
 ## REFERENCES 
 
-1.https://www.instructables.com/id/Advanced-useless-machine/ 
+1.https://wonderfulengineering.com/this-machine-has-just-been-awarded-the-most-useless-machine-of-2015/
 
 2.https://www.instructables.com/id/Rock-paper-scissors-Robot/
 
