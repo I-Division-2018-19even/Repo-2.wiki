@@ -3,7 +3,7 @@
 SL.NO|QUESTION|ANSWER|CATEGORY
 -|-|-|-
 1|How will the machine be used (Entertainment/Learning)?|For entertainment|Objective
-2|what shape and materials can the machine be made of?|It should be made of harmless components|Objective
+2|What shape and materials can the machine be made of?|It should be made of harmless components|Objective
 3|What age group of employees is a targeted user?|It should be suitable for the age of 25 to 55 yrs|Objective
 4|What other features are expected?|It should aid in stress relieving,user-friendly,affordable|Objective
 5|What can be the size of the machine?|It should be portable|Objective
