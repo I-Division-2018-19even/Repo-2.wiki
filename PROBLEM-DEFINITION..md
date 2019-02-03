@@ -18,6 +18,8 @@ basawaraj|954
 
 ## NEED STATEMENT 
 
+There is a need for an innovative useless machine as an entertainment source in a company workplace. Company management expects the machine to aid for stress relieving of their employees.
+
 ***
 
 
