@@ -6,6 +6,11 @@ SL.NO|SOURCES
 1|Internet
 2|Youtube
 3|Technical Blogs and online sites
+## DIY PROJECTS
+
+
+![](https://cdn.instructables.com/F7I/6O8N/J3YQN2NS/F7I6O8NJ3YQN2NS.LARGE.jpg?auto=webp&width=600)
+M10 Screw with 2 nuts and 2 washers, two 3D printed elements, very small one printing time about 30 min, two M2 screw, two zip ties.
 
 ## EXISTING SOLUTIONS TO THE PROBLEMS
 ![](https://pilbox.themuse.com/image.jpg?url=https%3A%2F%2Fassets.themuse.com%2Fuploaded%2Fattachments%2F21894.jpg%3Fv%3D0482acdf6fda2b2d6c6a7d19384c253f2a446434e68720e49f09cf0db0f6f200&prog=1&w=450)
