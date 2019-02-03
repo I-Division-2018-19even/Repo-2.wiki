@@ -5,7 +5,7 @@ SL.NO|SOURCES
 -|-
 1|Internet
 2|Youtube
-3|Blogs and online sites
+3|Technical Blogs and online sites
 
 ## EXISTING SOLUTIONS TO THE PROBLEMS
 
