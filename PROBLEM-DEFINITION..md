@@ -13,7 +13,12 @@ basawaraj|954
 #### 2)CLIENT:PROFF.MADHU ASUNDI
 #### 3)DESIGNERS:APOORVA JINDE,DEEPIKA KULKARNI,CHANNAVEERA PATIL,BASAWARAJ
 
+***
+
+
 ## NEED STATEMENT 
+
+***
 
 
 SL.NO|QUESTION|ANSWER|CATEGORY
@@ -33,6 +38,8 @@ SL.NO|QUESTION|ANSWER|CATEGORY
 13|How should the device interact with employee?|There should more human interaction as it is to be used in for stress relieving|Function
 14|What does useless mean?|Machine which should operate in leisure |Function
 
+***
+
 
 
 # REQUIREMENT TABLE FROM SURVEY
@@ -43,6 +50,8 @@ SL.NO|OBSERVATION FROM LIT.SURVEY|REQUIREMENTS
 3|As company employees will be in stress the possible aid can be|more human interaction and more entertainment
 4|Based on the size of the available machine in the market for entertainment|The size should not exceed 2ft X 2ft
 
+***
+
 # PAIR-WISE COMPARISON CHART
 OBJECTIVES|Entertainment|Affordable|User friendly|Portable|Score
 -|-|-|-|-|-
@@ -50,6 +59,8 @@ Entertainment|-|1|1|1|3
 Affordable|0|-|0|1|1
 User friendly|0|1|-|1|2
 Portable|0|0|0|-|0
+
+***
 
 # LIST OF OBJECTIVES
 1.Entertainment
@@ -63,6 +74,8 @@ Portable|0|0|0|-|0
 ## PROBLEM DEFINITION VERSION 1.1
 "Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable."
 
+***
+
 # LIST OF CONSTRAINTS
 1.Maximum weight
 
@@ -72,6 +85,8 @@ Portable|0|0|0|-|0
 
 ## PROBLEM DEFINITION VERSION 1.2
 "Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to function in one to one interface."
+
+***
 
 # LIST OF FUNCTIONS
 1.It should be able to either play music.
