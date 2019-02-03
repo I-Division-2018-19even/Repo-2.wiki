@@ -27,8 +27,11 @@ https://youtu.be/A4-nrhCzzew
 
 https://youtu.be/bna_5w5bhY4
 
+This is the useless machine with the advanced version with seven toggle switches.The included elements are old printer,motors,servos,etc.Many can be actually be used from recycling.Program for machine is written on Atmega Arduino IDE.As the box and the code for the servos are completed then from the power supply 12V is connected by L298 driver to stepper motor.After that the total setup is made to connect with the breadboard
 
 #### SOURCE OF INFORMATION: https://www.instructables.com/id/Advanced-useless-machine/ 
+
+
 
 #### COMPONENTS REQUIRED
 SL.NO|MATERIALS
@@ -53,6 +56,8 @@ SL.NO|MATERIALS
 
 Fig 2:ROCK-PAPER-SCISSORS ROBOT[2]
 #### Video link: https://youtu.be/o75F3omDnoU
+
+This is the game which is familiar to all of us.The three servos used represent the Rock paper and scissors respectively.When the hand is close to the SR04 module and the distance is less than 20cm,the buzzer makes the sound.According to the random function of the program,it randomly controls a servo changing angle to complete the game
 
 #### SOURCE OF INFORMATION: https://www.instructables.com/id/Rock-paper-scissors-Robot/
 
@@ -103,6 +108,8 @@ Fig 5:WHACK A HOLE GAME[5]
 
 #### Video link:https://youtu.be/t2-I-KtMJgY
 
+
+
 #### SOURCE OF INFORMATION:https://www.instructables.com/id/How-to-DIY-a-Whack-a-Mole-Game-With-Cardboard-Box/
 
 #### COMPONENTS REQUIRED
@@ -125,6 +132,8 @@ SL.NO|MATERIALS
 Fig 6: BUBBLE MACHINE[6]
 
 #### Video link:Not available
+
+
 
 #### SOURCE OF INFORMATION: https://www.instructables.com/id/Bubble-Machine/
 
