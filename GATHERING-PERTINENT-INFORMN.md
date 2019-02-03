@@ -6,7 +6,10 @@ SL.NO|SOURCES
 1|Internet
 2|Youtube
 3|Technical Blogs and online sites
+
 ## DIY PROJECTS
+***
+
 
 ### 1)LEAVE ME ALONE BOX-ADVANCED USELESS MACHINE
 
@@ -35,8 +38,7 @@ SL.NO|MATERIALS
 12|Stepper motor
 13|From old printer rail on which the carriage moves
 
-
-
+***
 ### 2)ROCK-PAPER-SCISSORS ROBOT
 ![](https://cdn.instructables.com/FNR/LPW6/JAMTYRHQ/FNRLPW6JAMTYRHQ.LARGE.jpg?auto=webp)
 
@@ -58,6 +60,7 @@ SL.NO|MATERIALS
 8|Cartoon
 9|Bamboo stick
 
+***
 ### 3)ARCADE-STYLE-ARDUINO MINI PUZZLE GAME
 
 ![](https://camo.githubusercontent.com/accb19b3e0d4a96f41aaad8496f96ae8f9a5604e/687474703a2f2f696d672e796f75747562652e636f6d2f76692f56307071374c547464526f2f302e6a7067)
@@ -65,8 +68,6 @@ SL.NO|MATERIALS
 Fig 3:ARCADE-STYLE-ARDUINO MINI PUZZLE GAME[3]
 #### Video link: https://youtu.be/V0pq7LTtdRo
 
-
-If you're like me, you find yourself fighting the urge to push every button, flip every switch, and turn every knob you see. This arcade-style puzzle box was designed to satiate those deep-seated desires. Powered by an Arduino, with completely custom wooden enclosure and components, this is a wood shop geek's first foray into the world of interactivity. For information on how I built the enclosure and a demonstration of how the game works, please see the youtube video linked below. This repository will only focus on parts, wiring, and the code. As always, feel free to contact me on youtube (gradyhillhouse), instagram (gradyhillhouse), or reddit (gradyh) if you have any questions or comments.
 
 #### COMPONENTS REQUIRED
 SL.NO|MATERIALS
@@ -82,6 +83,8 @@ SL.NO|MATERIALS
 The schematic below shows the wiring diagram. 
 ![](https://camo.githubusercontent.com/9d49b0ad14ac5b848e23cf2b9df1870a58b3c45d/687474703a2f2f692e696d6775722e636f6d2f473276305659302e706e67)
 Fig 4: WIRING DIAGRAM [4]
+
+***
 
 ### 4)BUBBLE MACHINE
 
@@ -102,9 +105,13 @@ SL.NO|MATERIALS
 4|Blower-12V centrifugal server fan
 5|Power
 
+***
+
 ### 5)BALL BALANCING BOT
 
 ![](https://cdn.instructables.com/FIN/TDUM/JQ2O706Z/FINTDUMJQ2O706Z.LARGE.jpg?auto=webp&width=467)
+
+Fig 6:BALL BALANCING BOT[6]
 
 #### Video link: https://youtu.be/57DbEEBF7sE
 
@@ -117,23 +124,50 @@ SL.NO|MATERIALS
 2|1uf capacitor
 3|0.1uf capacitor
 4|10uf capacitor
-5|T
+5|Two 22pf capacitor
+6|LED
+7|10K resistor
+8|1K resistor
+9|Two 22K resistor
+10|16mHZ quartz
+11|USB connector
+12|Power jack
+13|Headers
 
+### 6)FIDGET SPINNIG ROBOT
 
 ![](https://cdn.instructables.com/F7I/6O8N/J3YQN2NS/F7I6O8NJ3YQN2NS.LARGE.jpg?auto=webp&width=600)
-M10 Screw with 2 nuts and 2 washers, two 3D printed elements, very small one printing time about 30 min, two M2 screw, two zip ties.
+
+Fig 7: FIDGET SPINNIG ROBOT[7]
+
+#### Video link:https://youtu.be/F-r3e8R0_eA
+
+#### SOURCE OF INFORMATION:https://www.instructables.com/id/Fidget-Spinning-Robot/
+
+#### COMPONENTS REQUIRED
+SL.NO|MATERIALS
+-|-
+1|Two servo motors
+2|Arduino uno
+3|M10 Screw with two nuts and two washers
+4|Two M2 Screw
+5|Two Zip ties
+
 
 ## EXISTING SOLUTIONS TO THE PROBLEMS
 ![](https://pilbox.themuse.com/image.jpg?url=https%3A%2F%2Fassets.themuse.com%2Fuploaded%2Fattachments%2F21894.jpg%3Fv%3D0482acdf6fda2b2d6c6a7d19384c253f2a446434e68720e49f09cf0db0f6f200&prog=1&w=450)
 
 FIDGET SPINNER
+
 The Fidget Cube is a small desktop doohickey that incorporates a slew of traditional fidgety things—a clicker, a switch, a joystick, a set of rolling gears, a clickable ball and socket, and a rotating dial—in order to help you stay focused without losing your mind.  The campaign was an absolute smash hit on Kickstarter, and as far as we can see, it’s the perfect office toy. 
 ![](https://cmzone-vzbqbxhynotw9ion96xv.netdna-ssl.com/wp-content/uploads/2016/11/fidget-cube.jpg)
 
 USB WHACK IT 
+
 ![](http://5.mshcdn.com/wp-content/uploads/2011/01/p1958_press.jpg)
 
 BASKET BALL
+
 ![](http://eyyc17.com/wp-content/uploads/2018/05/fun-office-desk-toys-best-home-office-desk-drjamesghoodblog-with-fun-office-desk-toys-executive-home-office-furniture.jpg)
 
 Wall units can be of many different types. fun office desk toys are one of the most common type of all. They’re large and they often wrap across the TV. Modern wall units sometimes have a hollow section which is intended to allow for a wall-mounted TV. In some instances, the TV is attached with a back panel that’s area of the unit. fun office desk toys units contain many different storage options and often offer a mixture of drawers, shelves and closed compartments. They’re really practical although they’re not ideal for fun office desk toys. 
@@ -142,6 +176,7 @@ Wall units can be of many different types. fun office desk toys are one of the m
 https://youtu.be/mmVinwyZsN4
 
 ![](https://www.nerdmuch.com/wp-content/uploads/2015/07/afunta.jpg)
+
 Take your fun aerial with the AFUNTA Mini Drone Quadcopter. You’re able to fly in all directions, as this little guy uses a 6-axis gyro. It charges in just 30 minutes via USB, and then it’ll last for roughly 8 minutes of flying — just enough time to free your mind for a little while before going back to work. It’s easy to control, and a hell of a lot of fun.
 
 ![](https://www.bing.com/images/search?
