@@ -70,6 +70,7 @@ SL.NO|MATERIALS
 Fig 3:ARCADE-STYLE-ARDUINO MINI PUZZLE GAME[3]
 #### Video link: https://youtu.be/V0pq7LTtdRo
 
+#### SOUCE OFINFORMATION:https://github.com/gradyh/Arduino-Arcade-Puzzle-Box
 
 #### COMPONENTS REQUIRED
 SL.NO|MATERIALS
@@ -238,6 +239,26 @@ SL.NO|COMPONENTS|MECHANISM PRINCIPLE IDENTIFIED|LINKS
 9|7805 IC||https://www.electronicshub.org/understanding-7805-ic-voltage-regulator/
 
 ## DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT
+
+***
+
+## REFERENCES 
+
+1.https://www.instructables.com/id/Advanced-useless-machine/ 
+
+2.https://www.instructables.com/id/Rock-paper-scissors-Robot/
+
+3.https://github.com/gradyh/Arduino-Arcade-Puzzle-Box
+
+4.https://github.com/gradyh/Arduino-Arcade-Puzzle-Box
+
+5.https://www.instructables.com/id/How-to-DIY-a-Whack-a-Mole-Game-With-Cardboard-Box/
+
+6.https://www.instructables.com/id/Bubble-Machine/
+
+7.https://www.instructables.com/id/Ball-Balancing-PID-System/
+
+8.https://www.instructables.com/id/Fidget-Spinning-Robot/
 
 
 
