@@ -22,7 +22,7 @@ SL.NO|COMPONENTS|MECHANISM PRINCIPLE IDENTIFIED|LINKS
 6|Toy servo||https://www.elprocus.com/servo-motor/
 7|DC motor||https://circuitglobe.com/working-principle-of-a-dc-motor.html
 8|TWO CHANNEL RELAY||http://wiki.sunfounder.cc/index.php?title=2_Channel_5V_Relay_Module and http://www.geeetech.com/wiki/index.php/2-Channel_Relay_module
-9|TWO CHANNEL RELAY||https://www.electronicshub.org/understanding-7805-ic-voltage-regulator/
+9|7805 IC||https://www.electronicshub.org/understanding-7805-ic-voltage-regulator/
 
 ## DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT
 
