@@ -8,6 +8,81 @@ SL.NO|SOURCES
 3|Technical Blogs and online sites
 ## DIY PROJECTS
 
+### 1)LEAVE ME ALONE BOX-ADVANCED USELESS MACHINE
+
+![](https://cdn.instructables.com/FHX/LWV8/IF4IMQQG/FHXLWV8IF4IMQQG.LARGE.jpg?auto=webp&crop=3:2)
+
+Fig 1:LEAVE ME ALONE BOX[1]
+
+#### VIDEO LINK: https://youtu.be/QDWSbA0mdQk 
+
+#### COMPONENTS REQUIRED
+SL.NO|MATERIALS
+-|-
+1|Microcontroller Atmega8
+2|Capacitors
+3|ResistOrs to reset pins
+4|Quartx 16MHz
+5|Connectors and many wires
+6|DC Motor driver L298
+7|7 Toggle switch
+8|Power connectors
+9|Two wires supply switch
+10|Power supply (5V/2A,12V/2A)
+11|2 Servo motors 
+12|Stepper motor
+13|From old printer rail on which the carriage moves
+
+
+
+### 2)ROCK-PAPER-SCISSORS ROBOT
+![](https://cdn.instructables.com/FNR/LPW6/JAMTYRHQ/FNRLPW6JAMTYRHQ.LARGE.jpg?auto=webp)
+
+Fig 2:ROCK-PAPER-SCISSORS ROBOT[2]
+#### Video link: https://youtu.be/o75F3omDnoU
+
+#### COMPONENTS REQUIRED
+SL.NO|MATERIALS
+-|-
+1|Arduina uno
+2|Servo
+3|HC-SR04
+4|Buzzer
+5|Bread board
+6|Switch
+7|7.4V battery
+8|Cartoon
+9|Bamboo stick
+
+### 3)ARCADE-STYLE-ARDUINO MINI PUZZLE GAME
+
+![](https://camo.githubusercontent.com/accb19b3e0d4a96f41aaad8496f96ae8f9a5604e/687474703a2f2f696d672e796f75747562652e636f6d2f76692f56307071374c547464526f2f302e6a7067)
+
+Fig 
+
+
+If you're like me, you find yourself fighting the urge to push every button, flip every switch, and turn every knob you see. This arcade-style puzzle box was designed to satiate those deep-seated desires. Powered by an Arduino, with completely custom wooden enclosure and components, this is a wood shop geek's first foray into the world of interactivity. For information on how I built the enclosure and a demonstration of how the game works, please see the youtube video linked below. This repository will only focus on parts, wiring, and the code. As always, feel free to contact me on youtube (gradyhillhouse), instagram (gradyhillhouse), or reddit (gradyh) if you have any questions or comments.
+
+Parts List
+The following list covers the major parts I used in the build. Depending on the electrical parts you already own you'll need to season to taste. I've linked to the actual parts I used, when applicable.
+Arduino Uno
+Ten LEDs and appropriate resistors
+Three 10k potentiometers
+Two analog panel meters and appropriate resistors
+A big push button switch
+Vibration motor
+Wiring
+The schematic below shows the wiring diagram. 
+![](https://camo.githubusercontent.com/9d49b0ad14ac5b848e23cf2b9df1870a58b3c45d/687474703a2f2f692e696d6775722e636f6d2f473276305659302e706e67)
+
+BUBBLE MACHINE
+![](https://cdn.instructables.com/FNS/V71S/H006CBYG/FNSV71SH006CBYG.LARGE.jpg?auto=webp&width=699)
+
+
+BALL BALANCING BOT
+![](https://cdn.instructables.com/FIN/TDUM/JQ2O706Z/FINTDUMJQ2O706Z.LARGE.jpg?auto=webp&width=467)
+
+https://youtu.be/57DbEEBF7sE
 
 ![](https://cdn.instructables.com/F7I/6O8N/J3YQN2NS/F7I6O8NJ3YQN2NS.LARGE.jpg?auto=webp&width=600)
 M10 Screw with 2 nuts and 2 washers, two 3D printed elements, very small one printing time about 30 min, two M2 screw, two zip ties.
