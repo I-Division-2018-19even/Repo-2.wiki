@@ -10,7 +10,7 @@ Channaveera Patil|924
 basawaraj|954
 
 #### 1)USERS:COMPANY EMPLOYEES
-#### 2)CLIENT:PROFF:MADHU ASUNDI
+#### 2)CLIENT:PROFF.MADHU ASUNDI
 #### 3)DESIGNERS:APOORVA JINDE,DEEPIKA KULKARNI,CHANNAVEERA PATIL,BASAWARAJ
 
 ## NEED STATEMENT 
@@ -20,16 +20,18 @@ SL.NO|QUESTION|ANSWER|CATEGORY
 -|-|-|-
 1|How will the machine be used (Entertainment/Learning)?|For entertainment|Objective
 2|What shape and materials can the machine be made of?|It should be made of harmless components|Objective
-3|What age group of employees is a targeted user?|It should be suitable for the age of 25 to 55 yrs|Objective
+3|What age group of employees is a targeted user?|It should be suitable for the age of above 22 yrs|Objective
 4|What other features are expected?|It should aid in stress relieving,user-friendly,affordable|Objective
-5|
-6|What's the maximum weight that the machine must weigh?|Weight should not exceed 3kg|Constraint
-7|How much can it cost?|Cost should not exceed RS.4000|Constraint
-8|How should the machine be able to function|It should be able to function in one to one interface|Constraint
-9|What will be the size of the machine|It shoulb be less than 2ft X 2ft|Constraint
-9|What entertainment is expected for employees?|It can be in the form of music,game along with light i.e LED or laser display etc|Function
-10|How should the device interact with employee?|There should more human interaction as it is to be used in for stress relieving|Function
-11|What does useless mean?|Machine which should operate in leisure |Function
+5|Will the machine be automated or manual|It will be automated with just manual input|Objective
+6|Should the machine be locomotive or static in position|As per requirement but locomotive is more preferable|Objective
+7|What's the maximum weight that the machine must weigh?|Weight should not exceed 3kg|Constraint
+8|How much can it cost?|Cost should not exceed RS.4000|Constraint
+9|How should the machine be able to function|It should be able to function in one to one interface|Constraint
+10|What is the expected working time |It should atleast function for 45mins|Constraint
+11|What will be the size of the machine|It shoulb be less than 2ft X 2ft|Constraint
+12|What entertainment is expected for employees?|It can be in the form of music,game along with light i.e LED or laser display etc|Function
+13|How should the device interact with employee?|There should more human interaction as it is to be used in for stress relieving|Function
+14|What does useless mean?|Machine which should operate in leisure |Function
 
 
 
@@ -37,9 +39,9 @@ SL.NO|QUESTION|ANSWER|CATEGORY
 SL.NO|OBSERVATION FROM LIT.SURVEY|REQUIREMENTS
 -|-|-
 1|Based on the weight of the existing music speakers and gaming zone|The weight of the machine should not exceed 3kg
-2|
+2|Based on the cost of the competing machines in the market|The cost should not exceed RS.4000
 3|As company employees will be in stress the possible aid can be|more human interaction and more entertainment
-4||
+4|Based on the size of the available machine in the market for entertainment|The size should not exceed 2ft X 2ft
 
 # PAIR-WISE COMPARISON CHART
 OBJECTIVES|Entertainment|Affordable|User friendly|Portable|Score
@@ -79,7 +81,7 @@ Portable|0|0|0|-|0
 3.It should have some light or laser show along with music
 
 ## PROBLEM DEFINITION VERSION 1.3
-"Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to function in one to one interface.The mechanism involved should be such that it will aid in stress relieving by playing music or games with human interaction "
+"Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable.It's weight should not exceed 3kg. It should be suitable for the employee's use above age 22.It's cost should not exceed RS.4000.It should be able to function in one to one interface.The mechanism involved should be fully automated with human inputs and such that it will aid in stress relieving by playing music or games with human interaction "
 
 
 
