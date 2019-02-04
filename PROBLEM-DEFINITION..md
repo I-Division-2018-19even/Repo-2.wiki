@@ -40,8 +40,8 @@ SL.NO|QUESTION|ANSWER|CATEGORY
 13|What entertainment is expected for employees?|It is in the form of game |Function
 14|How should the device interact with employee?|There should be MORE human interaction as it is to be used in for stress relieving|Function
 15|How the gadget works for one input at a time|It gives one output by reversing the input toggle|Function
-16|What the machine does after taking just one input|The machine searches for the input toggle again and by lateral movement it reverses it.After reversing it will ask for input again.|Function
-17|How the machine works for multiple inputs|The cycle of giving inputs should continue until all the input toggles are completely reversed |Function
+16|What the machine does after taking just one input|The machine searches for the input toggle again and by lateral movement it reverses it.|Function
+17|How the machine works for multiple inputs|The loop of giving inputs should continue until all the input toggles are completely reversed |Function
 
 ***
 
