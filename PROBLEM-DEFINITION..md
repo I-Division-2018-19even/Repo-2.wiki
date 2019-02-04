@@ -58,13 +58,14 @@ SL.NO|OBSERVATION FROM LIT.SURVEY|REQUIREMENTS
 ***
 
 # PAIR-WISE COMPARISON CHART
-OBJECTIVES|Entertainment|Affordable|Aesthetic|Portable|User friendly|Score
--|-|-|-|-|-|-
-Entertainment|-|1|1|1|1|4
-Afordable|0|-|0|1|0|1
-Aesthetic|0|1|-|1|1|3
-Portable|0|0|0|-|0|0
-User friendly|0|1|0|1|-|2
+OBJECTIVES|Entertainment|Affordable|Aesthetic|Portable|User friendly|Mobility|Score
+-|-|-|-|-|-|-|-
+Entertainment|-|1|1|1|1|1|5
+Afordable|0|-|0|1|0|1|2
+Aesthetic|0|1|-|1|1|1|4
+Portable|0|0|0|-|0|1|1
+User friendly|0|1|0|1|-|1|3
+Mobility|0|0|0|0|0|-|0
 ***
 
 # LIST OF OBJECTIVES
@@ -77,6 +78,8 @@ User friendly|0|1|0|1|-|2
 4.Affordable
 
 5.Portable
+
+6.Mobility
 
 ## PROBLEM DEFINITION VERSION 1.1
 "Design an innovative useless machine as an entertainment source in a company workplace which should be aesthetic, user friendly,affordable and portable as an office desk toy."
