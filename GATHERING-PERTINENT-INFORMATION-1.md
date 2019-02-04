@@ -246,7 +246,7 @@ Fig 11:WATER TIC-TAC-TOE[11]
 ### 5)MINI DRONE
 ![](https://www.nerdmuch.com/wp-content/uploads/2015/07/afunta.jpg)
 Fig 12:MINI DRONE[12]
-
+### Cost Estimation: 2200 INR
 
 ***
 
