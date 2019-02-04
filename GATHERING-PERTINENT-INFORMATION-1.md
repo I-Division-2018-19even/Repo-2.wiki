@@ -244,15 +244,15 @@ Fig 12:MINI DRONE[12]
 ## COMPONENTS AND SUBCOMPONENTS WHICH CAN BE USED IN OUR PROJECTS ARE:
 SL.NO|COMPONENTS|MECHANISM PRINCIPLE IDENTIFIED|LINKS
 -|-|-|-
-1|Arduino||https://airccse.com/ijcacs/papers/1216ijcacs03.pdf and https://ieeexplore.ieee.org/abstract/document/6997578
-2|Stepper motor 28BYJ48 and stepper motor drive ULN2003||https://www.youtube.com/watch?v=B86nqDRskVU and https://www.instructables.com/id/28BYJ-48-Stepper-Motor-Control-System-Based-On-Ard/
-3|IR sensor||https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/ and https://www.quora.com/How-does-an-IR-sensor-work
-4|Bread board||https://www.engineersgarage.com/insight/how-breadboard-wor
+1|Arduino|Arduino is an open source microcontroller which can be easily be programmed , erased and reprogrammed at any instant of time.Based on simple microcontroller boards it is an open source computing platform|https://airccse.com/ijcacs/papers/1216ijcacs03.pdf and https://ieeexplore.ieee.org/abstract/document/6997578
+2|Stepper motor 28BYJ48 and stepper motor drive ULN2003|When start up the stepper motor will rotate in the clockwise direction, at the same time the stepping rate and the rotating direction is displayed|https://www.youtube.com/watch?v=B86nqDRskVU and https://www.instructables.com/id/28BYJ-48-Stepper-Motor-Control-System-Based-On-Ard/
+3|IR sensor|An infrared sensor is an electronic devicethat emits in order to sense some aspects of the surroundings.An IR sensor can be measure the heat of an object as well as detects the motion.|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/ and https://www.quora.com/How-does-an-IR-sensor-work
+4|Bread board||https://www.engineersgarage.com/insight/how-breadboard-working/
 5|Servo motor||https://www.electronicshub.org/servo-motors/ and https://www.edgefx.in/servo-motor-types-and-working-principle/
 6|Toy servo||https://www.elprocus.com/servo-motor/
-7|DC motor||https://circuitglobe.com/working-principle-of-a-dc-motor.html
+7|DC motor|DC motor is a device which converts the direct current into the mechanical work.It works on the principle of Lorentz law|https://circuitglobe.com/working-principle-of-a-dc-motor.html
 8|TWO CHANNEL RELAY||http://wiki.sunfounder.cc/index.php?title=2_Channel_5V_Relay_Module and http://www.geeetech.com/wiki/index.php/2-Channel_Relay_module
-9|7805 IC||https://www.electronicshub.org/understanding-7805-ic-voltage-regulator/
+9|7805 IC|7805 is a three terminal voltage regulator IC with a fixed output voltage of 5V useful in a wide range of applications |https://www.electronicshub.org/understanding-7805-ic-voltage-regulator/
 
 ## DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT
 
