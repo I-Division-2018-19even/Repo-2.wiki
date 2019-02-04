@@ -35,12 +35,12 @@ SL.NO|QUESTION|ANSWER|CATEGORY
 8|What's the maximum weight that the machine must weigh?|Weight should not exceed 3kg|Constraint
 9|How much can it cost?|Cost should not exceed RS.4000|Constraint
 10|How should the machine be able to function to the target user?|It should function as an one to one interface with user|Constraint
-11|What is the expected working time |It should at least function for 20mins|Constraint
-12|What will be the size of the machine|It should be less than 2ft X 2ft|Constraint
-13|What entertainment is expected for employees?|It can be in the form of music,game along with light i.e LED or laser display etc|Function
-14|How should the device interact with employee?|There should more human interaction as it is to be used in for stress relieving|Function
-15|What does useless mean?|Machine which should operate in leisure |Function
-16|Is there any need of learning aspect in the form of output from the gadget|Not necessary,if the output is entertainment then the purpose is valid|Function
+11|What is the expected working time |It should at least function for 3 hours|Constraint
+12|What will be the size of the machine|It should be around 210 X 297 mm(A4 SIZE)|Constraint
+13|What entertainment is expected for employees?|It is in the form of game |Function
+14|How should the device interact with employee?|There should be MORE human interaction as it is to be used in for stress relieving|Function
+15|How the gadget works for one input at a time|It gives one output by reversing the input toggle|
+16|How the machine works for multiple inputs|The cycle of giving inputs should continue until all the input toggles are completely reversed |Function
 
 ***
 
@@ -57,54 +57,58 @@ SL.NO|OBSERVATION FROM LIT.SURVEY|REQUIREMENTS
 ***
 
 # PAIR-WISE COMPARISON CHART
-OBJECTIVES|Entertainment|Affordable|User friendly|Portable|Score
--|-|-|-|-|-
-Entertainment|-|1|1|1|3
-Affordable|0|-|0|1|1
-User friendly|0|1|-|1|2
-Portable|0|0|0|-|0
-
+OBJECTIVES|Entertainment|Affordable|Aesthetic|Portable|User friendly|Score
+-|-|-|-|-|-|-
+Entertainment|-|1|1|1|1|4
+Afordable|0|-|0|1|0|1
+Aesthetic|0|1|-|1|1|3
+Portable|0|0|0|-|0|0
+User friendly|0|1|0|1|-|2
 ***
 
 # LIST OF OBJECTIVES
 1.Entertainment
 
-2.User friendly
+2.Aesthetic
 
-3.Affordable
+3.User friendly
 
-4.Portable
+4.Affordable
+
+5.Portable
 
 ## PROBLEM DEFINITION VERSION 1.1
-"Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable as an office desk toy."
+"Design an innovative useless machine as an entertainment source in a company workplace which should be aesthetic, user friendly,affordable and portable as an office desk toy."
 
 ***
 
 # LIST OF CONSTRAINTS
-1.Maximum weight
+1.Maximum weight-should not exceed 3kg
 
-2.Expenditure
+2.Expenditure-shougld be less than RS.4000
 
-3.No. of people it can entertain
+3.No. of people it can entertain-One user at a time
 
-4.Size of the machine
+4.Size of the machine-should be 210 X 297 mm(A4 SIZE)
 
-5.Functioning time
+5.Functioning time-3 hours
 
 ## PROBLEM DEFINITION VERSION 1.2
-"Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to function in one to one interface.Its functioning time should be minimum 20mins"
+"Design an innovative useless machine as an entertainment source in a company workplace which should be aesthetic, user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to function with one user at a time.The size of the machine should be around 210 X 297 mm(A4 SIZE). Its functioning time should be minimum 3 hours"
 
 ***
 
 # LIST OF FUNCTIONS
-1.It should be able to either play music.
+1.For one input it reverses the given toggle input.
 
-2.It should play any games.
+2.The machine searches for the input toggle and by lateral movement it reverses it.After reversing it will ask for input again.
 
-3.It should have some light or laser show along with music
+3.By giving mutiple inputs there will be output by the gadget to bring all the input toggles in the equilibrium
+
 
 ## PROBLEM DEFINITION VERSION 1.3
-"Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It should be suitable for the employee's useful for above age 22.It's cost should not exceed RS.4000.It should be able to function in one to one interface.Its functioning time should be minimum 20mins. The mechanism involved should be fully automated with human inputs and such that it will aid in stress relieving by playing music or games or any LED or laser show which involves human interaction "
+
+"Design an innovative useless machine as an entertainment source in a company workplace which should be aesthetic, user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to function with one user at a time.The size of the machine should be around 210 X 297 mm(A4 SIZE). Its functioning time should be minimum 3 hours.It will reduce the stress as there will be more interaction i.e by taking the input from the user and reversing it.The machine will search for the input toggle and by lateral movement it reverses it.After reversing, it will ask for input again.By giving mutiple inputs there will be output by the gadget to bring all the input toggles in the equilibrium."
 
 
 
