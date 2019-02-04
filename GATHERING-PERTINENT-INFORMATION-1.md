@@ -38,7 +38,7 @@ SL.NO|MATERIALS
 -|-
 1|Microcontroller Atmega8
 2|Capacitors
-3|ResistOrs to reset pins
+3|Resistors to reset pins
 4|Quartx 16MHz
 5|Connectors and many wires
 6|DC Motor driver L298
@@ -49,6 +49,8 @@ SL.NO|MATERIALS
 11|2 Servo motors 
 12|Stepper motor
 13|From old printer rail on which the carriage moves
+
+### Cost Estimation:
 
 ***
 ### 2)ROCK-PAPER-SCISSORS ROBOT
@@ -73,6 +75,8 @@ SL.NO|MATERIALS
 7|7.4V battery
 8|Cartoon
 9|Bamboo stick
+
+### Cost Estimation:
 
 ***
 ### 3)ARCADE-STYLE-ARDUINO MINI PUZZLE GAME
