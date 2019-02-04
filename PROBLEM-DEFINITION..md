@@ -105,14 +105,15 @@ Mobility|0|0|0|0|0|-|0
 # LIST OF FUNCTIONS
 1.For one input it reverses the given toggle input.
 
-2.The machine searches for the input toggle and by lateral movement it reverses it.After reversing it will ask for input again.
+2.The machine searches for the input toggle and by lateral movement it reverses it.
 
-3.By giving mutiple inputs there will be output by the gadget to bring all the input toggles in the equilibrium
+3.This loop continues until the user gives the input.
 
+4.The machine continues reversing until all the given toggle inputs are brought in equilibrium.
 
 ## PROBLEM DEFINITION VERSION 1.3
 
-"Design an innovative useless machine as an entertainment source in a company workplace which should be aesthetic, user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to function with one user at a time.The size of the machine should be around 210 X 297 mm(A4 SIZE). Its functioning time should be minimum 3 hours.It will reduce the stress as there will be more interaction i.e by taking the input from the user and reversing it.The machine will search for the input toggle and by lateral movement it reverses it.After reversing, it will ask for input again.By giving mutiple inputs there will be output by the gadget to bring all the input toggles in the equilibrium."
+"Design an innovative useless machine as an entertainment source in a company workplace which should be aesthetic, user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to function with one user at a time.The size of the machine should be around 210 X 297 mm(A4 SIZE). Its functioning time should be minimum 3 hours.It will reduce the stress as there will be more interaction i.e by taking the input from the user and reversing it.The machine will search for the input toggle and by lateral movement it reverses it.This loop shall continue until the user gives the input.The machine continues reversing until all the given toggle inputs are brought in equilibrium."
 
 
 
