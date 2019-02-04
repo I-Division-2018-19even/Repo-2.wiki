@@ -53,7 +53,7 @@ SL.NO|OBSERVATION FROM LIT.SURVEY|REQUIREMENTS
 1|Based on the weight of the existing music speakers and gaming zone|The weight of the machine should not exceed 3kg
 2|Based on the cost of the competing machines in the market|The cost should not exceed RS.4000
 3|As company employees will be in stress the possible aid can be|more human interaction and more entertainment
-4|Based on the size of the available machine in the market for entertainment|The size should not exceed 2ft X 2ft
+4|Based on the size of the available machine in the market for entertainment|The size should not exceed 210 X 297 mm(A4 SIZE)
 
 ***
 
