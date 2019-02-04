@@ -216,22 +216,23 @@ Fig 8: FIDGET CUBE[8]
 FIDGET CUBE
 The Fidget cube is a small gadget with a clicker, a switch, a joystick, a set of rolling gers and a rotating dial in order to help you stay focused without loosing your mind.it is one of the most perfect office toy today but there is not so much of the stress relieved from the gadget
 
-**Cost estimation**:The price of fidget cube is INR 230.
+### Cost estimation:The price of fidget cube is INR 230.
 
 ***
 ### 2)USB WHACK IT 
 
 ![](http://5.mshcdn.com/wp-content/uploads/2011/01/p1958_press.jpg)
 
-Fig 9:WHACH IT GAME[9]
+Fig 9:WHACK IT GAME[9]
 
 #### Video link:https://youtu.be/t2-I-KtMJgY
+### Cost Estimation:800 INR
 ***
 ### 3)TABLE BASKET BALL
 
 ![](http://eyyc17.com/wp-content/uploads/2018/05/fun-office-desk-toys-best-home-office-desk-drjamesghoodblog-with-fun-office-desk-toys-executive-home-office-furniture.jpg)
 Fig 10:TABLE BASKET BALL[10]
- 
+ ### Cost Estimation:1200 INR
 ***
 
 ### 4)WATER TIC-TAC-TOE
@@ -239,7 +240,7 @@ Fig 10:TABLE BASKET BALL[10]
 
 Fig 11:WATER TIC-TAC-TOE[11]
 #### Video link: https://youtu.be/mmVinwyZsN4
-
+### Cost Estimation:3200 INR
 ***
 
 ### 5)MINI DRONE
