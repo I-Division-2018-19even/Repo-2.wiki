@@ -34,7 +34,7 @@ SL.NO|QUESTION|ANSWER|CATEGORY
 7|Which type of industry can make use of it|It is like an **OFFICE DESK TOY** in any industry|Objective
 8|What's the maximum weight that the machine must weigh?|Weight should not exceed 3kg|Constraint
 9|How much can it cost?|Cost should not exceed RS.4000|Constraint
-10|How should the machine be able to function|It should be able to function in one to one interface|Constraint
+10|How should the machine be able to function to the target user?|It should function as an one to one interface with user|Constraint
 11|What is the expected working time |It should atleast function for 45mins|Constraint
 12|What will be the size of the machine|It shoulb be less than 2ft X 2ft|Constraint
 13|What entertainment is expected for employees?|It can be in the form of music,game along with light i.e LED or laser display etc|Function
