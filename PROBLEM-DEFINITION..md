@@ -7,11 +7,11 @@ NAME|ROLL.NO
 Apoorva Jinde|904
 Deepika Kulkarni|930
 Channaveera Patil|924
-basawaraj|954
+Basavaraj Sajjan|950
 
 #### 1)USERS:COMPANY EMPLOYEES
 #### 2)CLIENT:PROFF.MADHU ASUNDI
-#### 3)DESIGNERS:APOORVA JINDE,DEEPIKA KULKARNI,CHANNAVEERA PATIL,BASAWARAJ
+#### 3)DESIGNERS:APOORVA JINDE,DEEPIKA KULKARNI,CHANNAVEERA PATIL,BASAVARAJ SAJJAN
 
 ***
 
@@ -31,14 +31,16 @@ SL.NO|QUESTION|ANSWER|CATEGORY
 4|What other features are expected?|It should aid in stress relieving,user-friendly,affordable|Objective
 5|Will the machine be automated or manual|It will be automated with just manual input|Objective
 6|Should the machine be locomotive or static in position|As per requirement but locomotive is more preferable|Objective
-7|What's the maximum weight that the machine must weigh?|Weight should not exceed 3kg|Constraint
-8|How much can it cost?|Cost should not exceed RS.4000|Constraint
-9|How should the machine be able to function|It should be able to function in one to one interface|Constraint
-10|What is the expected working time |It should atleast function for 45mins|Constraint
-11|What will be the size of the machine|It shoulb be less than 2ft X 2ft|Constraint
-12|What entertainment is expected for employees?|It can be in the form of music,game along with light i.e LED or laser display etc|Function
-13|How should the device interact with employee?|There should more human interaction as it is to be used in for stress relieving|Function
-14|What does useless mean?|Machine which should operate in leisure |Function
+7|Which type of industry can make use of it|It is like an **OFFICE DESK TOY** in any industry|Objective
+8|What's the maximum weight that the machine must weigh?|Weight should not exceed 3kg|Constraint
+9|How much can it cost?|Cost should not exceed RS.4000|Constraint
+10|How should the machine be able to function|It should be able to function in one to one interface|Constraint
+11|What is the expected working time |It should atleast function for 45mins|Constraint
+12|What will be the size of the machine|It shoulb be less than 2ft X 2ft|Constraint
+13|What entertainment is expected for employees?|It can be in the form of music,game along with light i.e LED or laser display etc|Function
+14|How should the device interact with employee?|There should more human interaction as it is to be used in for stress relieving|Function
+15|What does useless mean?|Machine which should operate in leisure |Function
+16|Is there any need of learning aspect in the form of output from the gadget|Not necessary,if the output is entertainment then the purpose is valid|Function
 
 ***
 
