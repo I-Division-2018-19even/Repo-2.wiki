@@ -248,11 +248,10 @@ SL.NO|COMPONENTS|MECHANISM PRINCIPLE IDENTIFIED|LINKS
 2|Stepper motor 28BYJ48 and stepper motor drive ULN2003|When start up the stepper motor will rotate in the clockwise direction, at the same time the stepping rate and the rotating direction is displayed|https://www.youtube.com/watch?v=B86nqDRskVU and https://www.instructables.com/id/28BYJ-48-Stepper-Motor-Control-System-Based-On-Ard/
 3|IR sensor|An infrared sensor is an electronic devicethat emits in order to sense some aspects of the surroundings.An IR sensor can be measure the heat of an object as well as detects the motion.|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/ and https://www.quora.com/How-does-an-IR-sensor-work
 4|Bread board||https://www.engineersgarage.com/insight/how-breadboard-working/
-5|Servo motor||https://www.electronicshub.org/servo-motors/ and https://www.edgefx.in/servo-motor-types-and-working-principle/
-6|Toy servo||https://www.elprocus.com/servo-motor/
-7|DC motor|DC motor is a device which converts the direct current into the mechanical work.It works on the principle of Lorentz law|https://circuitglobe.com/working-principle-of-a-dc-motor.html
-8|TWO CHANNEL RELAY||http://wiki.sunfounder.cc/index.php?title=2_Channel_5V_Relay_Module and http://www.geeetech.com/wiki/index.php/2-Channel_Relay_module
-9|7805 IC|7805 is a three terminal voltage regulator IC with a fixed output voltage of 5V useful in a wide range of applications |https://www.electronicshub.org/understanding-7805-ic-voltage-regulator/
+5|Servo motor|A servo motor is a linear or rotatory actuator that provides fast precision position control for closed loop position control applications|https://www.electronicshub.org/servo-motors/ and https://www.edgefx.in/servo-motor-types-and-working-principle/
+6|DC motor|DC motor is a device which converts the direct current into the mechanical work.It works on the principle of Lorentz law|https://circuitglobe.com/working-principle-of-a-dc-motor.html
+7|TWO CHANNEL RELAY||http://wiki.sunfounder.cc/index.php?title=2_Channel_5V_Relay_Module and http://www.geeetech.com/wiki/index.php/2-Channel_Relay_module
+8|7805 IC|7805 is a three terminal voltage regulator IC with a fixed output voltage of 5V useful in a wide range of applications |https://www.electronicshub.org/understanding-7805-ic-voltage-regulator/
 
 ## DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT
 
