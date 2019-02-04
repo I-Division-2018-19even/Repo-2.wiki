@@ -50,7 +50,7 @@ SL.NO|MATERIALS
 12|Stepper motor
 13|From old printer rail on which the carriage moves
 
-### Cost Estimation:
+### Cost Estimation: Rs.4000
 
 ***
 ### 2)ROCK-PAPER-SCISSORS ROBOT
@@ -66,7 +66,7 @@ This is the game which is familiar to all of us.The three servos used represent 
 #### COMPONENTS REQUIRED
 SL.NO|MATERIALS
 -|-
-1|Arduina uno
+1|Arduino uno
 2|Servo
 3|HC-SR04
 4|Buzzer
@@ -76,7 +76,7 @@ SL.NO|MATERIALS
 8|Cartoon
 9|Bamboo stick
 
-### Cost Estimation:
+### Cost Estimation: Rs1500
 
 ***
 ### 3)ARCADE-STYLE-ARDUINO MINI PUZZLE GAME
@@ -86,7 +86,7 @@ SL.NO|MATERIALS
 Fig 3:ARCADE-STYLE-ARDUINO MINI PUZZLE GAME[3]
 #### Video link: https://youtu.be/V0pq7LTtdRo
 
-#### SOUCE OFINFORMATION:https://github.com/gradyh/Arduino-Arcade-Puzzle-Box
+#### SOURCE OF INFORMATION:https://github.com/gradyh/Arduino-Arcade-Puzzle-Box
 
 #### COMPONENTS REQUIRED
 SL.NO|MATERIALS
@@ -102,6 +102,7 @@ SL.NO|MATERIALS
 The schematic below shows the wiring diagram. 
 ![](https://camo.githubusercontent.com/9d49b0ad14ac5b848e23cf2b9df1870a58b3c45d/687474703a2f2f692e696d6775722e636f6d2f473276305659302e706e67)
 Fig 4: WIRING DIAGRAM [4]
+### Cost Estimation: Rs1500
 
 ***
 ### 4)WHACK A HOLE GAME
@@ -129,6 +130,8 @@ SL.NO|MATERIALS
 7|Soldering iron
 8|Cutting plier
 
+### Cost Estimation:Rs1000
+
 ### 5)BUBBLE MACHINE
 
 ![](https://cdn.instructables.com/FNS/V71S/H006CBYG/FNSV71SH006CBYG.LARGE.jpg?auto=webp&width=699)
@@ -149,7 +152,7 @@ SL.NO|MATERIALS
 3|Bubble ring
 4|Blower-12V centrifugal server fan
 5|Power
-
+### Cost Estimation:Rs1200
 ***
 
 ### 6)BALL BALANCING BOT
@@ -178,6 +181,7 @@ SL.NO|MATERIALS
 11|USB connector
 12|Power jack
 13|Headers
+### Cost Estimation:Rs2000
 
 ### 7)FIDGET SPINNIG ROBOT
 
@@ -197,7 +201,7 @@ SL.NO|MATERIALS
 3|M10 Screw with two nuts and two washers
 4|Two M2 Screw
 5|Two Zip ties
-
+### Cost Estimation:Rs1600
 
 
 
