@@ -35,8 +35,8 @@ SL.NO|QUESTION|ANSWER|CATEGORY
 8|What's the maximum weight that the machine must weigh?|Weight should not exceed 3kg|Constraint
 9|How much can it cost?|Cost should not exceed RS.4000|Constraint
 10|How should the machine be able to function to the target user?|It should function as an one to one interface with user|Constraint
-11|What is the expected working time |It should atleast function for 20mins|Constraint
-12|What will be the size of the machine|It shoulb be less than 2ft X 2ft|Constraint
+11|What is the expected working time |It should at least function for 20mins|Constraint
+12|What will be the size of the machine|It should be less than 2ft X 2ft|Constraint
 13|What entertainment is expected for employees?|It can be in the form of music,game along with light i.e LED or laser display etc|Function
 14|How should the device interact with employee?|There should more human interaction as it is to be used in for stress relieving|Function
 15|What does useless mean?|Machine which should operate in leisure |Function
@@ -104,7 +104,7 @@ Portable|0|0|0|-|0
 3.It should have some light or laser show along with music
 
 ## PROBLEM DEFINITION VERSION 1.3
-"Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It should be suitable for the employee's usefull for above age 22.It's cost should not exceed RS.4000.It should be able to function in one to one interface.Its functioning time should be minimum 20mins.The mechanism involved should be fully automated with human inputs and such that it will aid in stress relieving by playing music or games or any LED or laser show which involves human interaction "
+"Design an innovative useless machine as an entertainment source in a company workplace which should be user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It should be suitable for the employee's useful for above age 22.It's cost should not exceed RS.4000.It should be able to function in one to one interface.Its functioning time should be minimum 20mins. The mechanism involved should be fully automated with human inputs and such that it will aid in stress relieving by playing music or games or any LED or laser show which involves human interaction "
 
 
 
