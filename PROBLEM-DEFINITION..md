@@ -103,13 +103,13 @@ Mobility|0|0|0|0|0|-|0
 ***
 
 # LIST OF FUNCTIONS
-1.For one input it reverses the given toggle input.
+1.For one input(WHEEL,BUTTON,TOGGLE) it reverses the given input.
 
-2.The machine searches for the input toggle and by lateral movement it reverses it.
+2.The machine senses and searches for the input position and by lateral movement it rotates the wheel in anticlockwise,for the button it presses in, for the toggle it retraces.
 
 3.This loop continues until the user gives the input.
 
-4.The machine continues reversing until all the given toggle inputs are brought in equilibrium.
+4.The machine continues reversing until all the given inputs are brought in equilibrium.
 
 ## PROBLEM DEFINITION VERSION 1.3
 
