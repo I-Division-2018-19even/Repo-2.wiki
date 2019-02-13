@@ -5,11 +5,15 @@
 # LIST OF FUNCTIONS
 1.For one input(WHEEL,BUTTON,TOGGLE) it reverses the given input.
 
-2.The machine senses and searches for the input position and by lateral movement it rotates the wheel in anticlockwise,for the button it presses in, for the toggle it retraces.
+2.The machine senses
+ 
+3.searches for the input position 
 
-3.This loop continues until the user gives the input.
+4.By lateral movement it rotates the wheel in anticlockwise,for the button it presses in, for the toggle it retraces.
 
-4.The machine continues reversing until all the given inputs are brought in equilibrium.
+5.This loop continues until the user gives the input.
+
+6.The machine continues reversing until all the given inputs are brought in equilibrium.
 
 
 # BLACK BOX REPRESENTATION
