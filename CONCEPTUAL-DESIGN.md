@@ -17,7 +17,7 @@
 
 
 # BLACK BOX REPRESENTATION
-![screenshot 185](https://user-images.githubusercontent.com/46927906/52687463-11a33380-2f78-11e9-9a38-bff6d57eb86b.png)
+![screenshot 181](https://user-images.githubusercontent.com/46927906/52688868-297db600-2f7e-11e9-9373-94f76490811f.png)
 
 ***
 # GLASS BOX REPRESENTATION
