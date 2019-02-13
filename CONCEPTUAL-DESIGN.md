@@ -21,7 +21,8 @@
 
 ***
 # GLASS BOX REPRESENTATION
-![screenshot 183](https://user-images.githubusercontent.com/46927906/52687472-17991480-2f78-11e9-8285-cfe7657271c8.png)
+![screenshot 188](https://user-images.githubusercontent.com/46927906/52688721-95135380-2f7d-11e9-9b7e-176101128969.png)
+
 
 ***
 # USER SYSTEM INTERACTION
@@ -38,7 +39,7 @@ USER |SYSTEM INTERACTION
 
 ***
 # FUNCTIONAL TREE
-![screenshot 186](https://user-images.githubusercontent.com/46927906/52687476-1c5dc880-2f78-11e9-899f-aa3a868a7bec.png)
+![screenshot 189](https://user-images.githubusercontent.com/46927906/52688714-8c228200-2f7d-11e9-8847-085a60c023c0.png)
 
 ***
 # MORPHOLOGICAL CHART
