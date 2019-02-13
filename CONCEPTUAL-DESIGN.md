@@ -1,15 +1,15 @@
 # PROBLEM DEFINITION
 
-"Design an innovative useless machine as an entertainment source in a company workplace which should be aesthetic, user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to function with one user at a time.The size of the machine should be around 210 X 297 mm(A4 SIZE). Its functioning time should be minimum 3 hours.It will reduce the stress as there will be more interaction i.e by taking the input(rotating wheel,button press,toggle switch in)from the user and reversing it.The machine will search for the input toggle and by lateral movement it reverses it, rotates the wheel in anticlockwise,for the button it presses in, for the toggle it retraces.This loop shall continue until the user gives the input.The machine continues reversing until all the given toggle inputs are brought in equilibrium."
+"Design an innovative useless machine as an entertainment source in a company workplace which should be aesthetic, user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to function with one user at a time.The size of the machine should be around 210 X 297 mm(A4 SIZE). Its functioning time should be minimum 3 hours.It will reduce the stress as there will be more interaction i.e by taking the input(rotating wheel,button press,toggle switch in)from the user and reversing it.The machine will sense, search for the input and read the position by lateral movement it reverses it.This shall continue until the user gives the input.The machine continues reversing until all the given inputs are brought in equilibrium."
 
 # LIST OF FUNCTIONS
 1.For one input(WHEEL,BUTTON,TOGGLE) it reverses the given input.
 
-2.The machine senses
+2.The machine senses.
  
-3.searches for the input position 
+3.Searches for the input position.
 
-4.By lateral movement it rotates the wheel in anticlockwise,for the button it presses in, for the toggle it retraces.
+4.By lateral movement it goes the given position and reverses it.
 
 5.This loop continues until the user gives the input.
 
