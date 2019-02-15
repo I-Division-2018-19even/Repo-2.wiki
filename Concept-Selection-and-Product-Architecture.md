@@ -1,0 +1,12 @@
+OBJECTIVES|WEIGHTAGE|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4
+-|-|-|-|-|-
+ENTERTAINMENT|8|+|Datum|-|--
+AFFORDABLE|7|-|Datum|+|-
+AESTHETIC|6|++|Datum|+|+
+PORTABLITY|3|0|Datum|0|0
+USER FRIENDLY|4|+|Datum|0|-
+SAFETY|9|-|Datum|-|--
++SCORE|**|24|0 | 13| 6
+-SCORE|** |16| 0 | 17| -45  
+TOTAL| ** | 8 |0  | -4 | -39
+
