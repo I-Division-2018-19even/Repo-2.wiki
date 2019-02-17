@@ -30,7 +30,8 @@ DATA INTERACTION|1|1
 MATERIAL INTERACTION|0|0
 SPATIAL INTERACTION|1|0
 
-EXPLANATION:
+EXPLANATION:As there is no transmission of energy from sensing unit to the reversing input unit ,but there are signals to be transmitted from sub system 1 to sub system 2 i.e
+
 ***
 ## SUB SYSTEM 2
 TYPE OF INTERACTION |SUB SYSTEM 1|SUB SYSTEM 3
