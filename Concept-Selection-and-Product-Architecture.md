@@ -15,16 +15,41 @@ SAFETY|9
 
 OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4
 -|-|-|-|-|-
-ENTERTAINMENT|8|+|Datum|-|--
-AFFORDABLE|7|-|Datum|+|-
-AESTHETIC|6|++|Datum|+|+
-PORTABLITY|3|0|Datum|0|0
+ENTERTAINMENT|9|+|Datum|-|0
+SAFETY|8|-|Datum|-|--
+AFFORDABLE|7|-|Datum|+|--
+AESTHETIC|6|++|Datum|-|+
 USER FRIENDLY|4|+|Datum|0|-
-SAFETY|9|-|Datum|-|--
-+SCORE|**|24|0 | 13| 6
--SCORE|** |16| 0 | 17| -45  
-TOTAL| ** | 8 |0  | -4 | -39
++SCORE||24|0 | 13| 6
+-SCORE| |16|0|17|-45  
+TOTAL| | 8 |0|-4|-39
 
 The best concept selected is **Design idea 1**
 
 # JUSTIFICATION 
+DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
+-|-|-|-
+1|ENTERTAINMENT|+|The user has different task of rotating the wheel 
+**|SAFETY|-|As the complexity of the robotic arm is more compared to datum
+**|AFFORDABLE|-|Due to the presence of the small wheels 
+**|AESTHETIC|++|It looks different compared to datum
+**|USER FRIENDLY|+|As not much effort id required to rotate the wheel
+
+DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
+-|-|-|-
+2|ENTERTAINMENT|0|Datum
+ |SAFETY|0|Datum
+ |AFFORDABLE|0|Datum
+ |AESTHETIC|0|Datum
+ |USER FRIENDLY|0|Datum
+
+
+# IDENTIFIED LIST OF SUBSYSTEMS
+
+SL.NO|SUBSYSTEMS
+-|-
+1|SENSING OF THE POSITION OF USER INPUT
+2|REVERSING OF THE INPUT
+3|LED DISPLAY AND MUSIC 
+
+
