@@ -4,11 +4,11 @@
 OBJECTIVES|WEIGHTAGE
 -|-
 ENTERTAINMENT|8
+SAFETY|9
 AFFORDABLE|7
 AESTHETIC|6
-PORTABILITY|3
 USER FRIENDLY|4
-SAFETY|9
+
 
 # PUGH CHART
 
@@ -33,15 +33,31 @@ DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 **|SAFETY|-|As the complexity of the robotic arm is more compared to datum
 **|AFFORDABLE|-|Due to the presence of the small wheels 
 **|AESTHETIC|++|It looks different compared to datum
-**|USER FRIENDLY|+|As not much effort id required to rotate the wheel
+**|USER FRIENDLY|+|As not much effort is required to rotate the wheel
 
 DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 -|-|-|-
 2|ENTERTAINMENT|0|Datum
- |SAFETY|0|Datum
- |AFFORDABLE|0|Datum
- |AESTHETIC|0|Datum
- |USER FRIENDLY|0|Datum
+ **|SAFETY|0|Datum
+** |AFFORDABLE|0|Datum
+ **|AESTHETIC|0|Datum
+ **|USER FRIENDLY|0|Datum
+
+DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
+-|-|-|-
+3|ENTERTAINMENT|-|As it constists of pushing the switch in
+ **|SAFETY|0|Safety factor is same as compared todatum
+ **|AFFORDABLE|+|As it consists of only small toggle
+ **|AESTHETIC|-|As it has simple toggle with no colour,shape aspects compared to datum 
+ **|USER FRIENDLY|0|Same as datum
+
+DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
+-|-|-|-
+3|ENTERTAINMENT|0|No additional entertainment because of the presence of scorpion arm
+ **|SAFETY|--|As scorpion arm has more complexity
+** |AFFORDABLE|--|As scorpion arm has more complexity and hence more the cost
+ **|AESTHETIC|0|As the arm is present inside the system which makes no difference for the outer look
+ **|USER FRIENDLY|-|It requires more time and power to do the same work when compared to datum
 
 
 # IDENTIFIED LIST OF SUBSYSTEMS
