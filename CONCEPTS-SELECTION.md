@@ -16,13 +16,13 @@ USER FRIENDLY|4
 OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4
 -|-|-|-|-|-
 ENTERTAINMENT|9|+|Datum|-|0
-SAFETY|8|-|Datum|-|--
+SAFETY|8|-|Datum|0|--
 AFFORDABLE|7|-|Datum|+|--
-AESTHETIC|6|++|Datum|-|+
+AESTHETIC|6|++|Datum|-|0
 USER FRIENDLY|4|+|Datum|0|-
-+SCORE||24|0 | 13| 6
--SCORE| |16|0|17|-45  
-TOTAL| | 8 |0|-4|-39
++SCORE| |25|0 | 7|0
+-SCORE| |15|0|15|34 
+TOTAL| |10|0|-8|-34
 
 The best concept selected is **Design idea 1**
 
