@@ -53,7 +53,7 @@ DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 
 DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 -|-|-|-
-3|ENTERTAINMENT|0|No additional entertainment because of the presence of scorpion arm
+4|ENTERTAINMENT|0|No additional entertainment because of the presence of scorpion arm
  **|SAFETY|--|As scorpion arm has more complexity
 ** |AFFORDABLE|--|As scorpion arm has more complexity and hence more the cost
  **|AESTHETIC|0|As the arm is present inside the system which makes no difference for the outer look
