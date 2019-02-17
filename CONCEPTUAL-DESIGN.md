@@ -9,7 +9,7 @@
  
 3.Searches for the input position.
 
-4.By lateral movement it goes to the given position and reverses it.
+4.By lateral movement it goes to the given position and by vertical movement reverses it.
 
 5.This loop continues until the user gives the input.
 
