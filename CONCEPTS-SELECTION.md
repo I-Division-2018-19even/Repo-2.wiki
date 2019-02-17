@@ -9,6 +9,10 @@ AFFORDABLE|7
 AESTHETIC|6
 USER FRIENDLY|4
 
+***
+
+
+***
 
 # PUGH CHART
 
@@ -26,6 +30,10 @@ TOTAL| |10|0|-8|-34
 
 The best concept selected is **Design idea 1**
 
+***
+
+***
+
 # JUSTIFICATION 
 DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 -|-|-|-
@@ -35,6 +43,8 @@ DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 **|AESTHETIC|++|It looks different compared to datum
 **|USER FRIENDLY|+|As not much effort is required to rotate the wheel
 
+***
+
 DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 -|-|-|-
 2|ENTERTAINMENT|0|Datum
@@ -43,6 +53,8 @@ DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
  **|AESTHETIC|0|Datum
  **|USER FRIENDLY|0|Datum
 
+***
+
 DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 -|-|-|-
 3|ENTERTAINMENT|-|As it constists of pushing the switch in
@@ -50,6 +62,8 @@ DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
  **|AFFORDABLE|+|As it consists of only small toggle
  **|AESTHETIC|-|As it has simple toggle with no colour,shape aspects compared to datum 
  **|USER FRIENDLY|0|Same as datum
+
+***
 
 DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 -|-|-|-
@@ -60,5 +74,9 @@ DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
  **|USER FRIENDLY|-|It requires more time and power to do the same work when compared to datum
 
 
+***
 
 
+
+
+***
