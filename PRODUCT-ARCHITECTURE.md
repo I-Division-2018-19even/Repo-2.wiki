@@ -30,7 +30,7 @@ DATA INTERACTION|1|1
 MATERIAL INTERACTION|0|0
 SPATIAL INTERACTION|1|0
 
-EXPLANATION:As there is no transmission of energy from sensing unit to the reversing input unit ,but there are signals to be transmitted from sub system 1 to sub system 2 i.e
+EXPLANATION:As there is no transmission of energy from sensing unit to the reversing input unit ,but there are signals to be transmitted from sub system 1 to sub system 2 i.e the lateral movement starts after sensing the input and its position and hence it stops at the required position. There is no material transfer between any subsystems. 
 
 ***
 ## SUB SYSTEM 2
@@ -41,7 +41,8 @@ DATA INTERACTION|1|0
 MATERIAL INTERACTION|0|0
 SPATIAL INTERACTION|1|0
 
-EXPLANATION:
+EXPLANATION:As there is no transmission of energy from the reversing input unit to any subsystems ,but there are signals to be transmitted from sub system 1 to sub system 2 i.e the lateral movement starts after sensing the input and its position and hence it stops at the required position but no data interaction with system 3. There is no material transfer between any subsystems. 
+
 ***
 ## SUB SYSTEM 3
 TYPE OF INTERACTION |SUB SYSTEM 1|SUB SYSTEM 2
@@ -51,5 +52,6 @@ DATA INTERACTION|1|0
 MATERIAL INTERACTION|0|0
 SPATIAL INTERACTION|1|0
 
-EXPLANATION:
+EXPLANATION:As there is no transmission of energy from entertainment unit sensing unit and to the reversing input unit ,but there are signals to be transmitted from sub system 1 to sub system 3, i.e when the machine senses the user input it has to start led display and sound.There is no material transfer between any subsystems. 
+
 ***
