@@ -30,7 +30,7 @@ DATA INTERACTION|1|1
 MATERIAL INTERACTION|0|0
 SPATIAL INTERACTION|1|0
 
-**EXPLANATION**:As there is no transmission of energy from sensing unit to the reversing input unit ,but there are signals to be transmitted from sub system 1 to sub system 2 i.e the lateral movement starts after sensing the input and its position and hence it stops at the required position. There is no material transfer between any subsystems. 
+**EXPLANATION**: As there is no transmission of energy from sensing unit to the reversing input unit ,but there are signals to be transmitted from sub system 1 to sub system 2 i.e the lateral movement starts after sensing the input and its position and hence it stops at the required position. There is no material transfer between any subsystems. 
 
 ***
 ## SUB SYSTEM 2
