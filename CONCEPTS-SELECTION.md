@@ -76,6 +76,8 @@ DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 
 ***
 
+# SELECTED DESIGN
+![screenshot 195](https://user-images.githubusercontent.com/46927906/52944520-8f5ea900-3395-11e9-9418-32ec9e81792b.png)
 
 
 
