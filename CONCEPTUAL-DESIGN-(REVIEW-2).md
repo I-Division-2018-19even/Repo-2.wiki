@@ -1,6 +1,6 @@
 # PROBLEM DEFINITION
 
-"Design an innovative useless machine as an entertainment source in a company workplace which should be aesthetic, user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to function with one user at a time.The size of the machine should be around 210 X 297 mm(A4 SIZE). Its functioning time should be minimum 3 hours.It will reduce the stress as there will be more interaction i.e by taking the input(rotating wheel,button press,toggle switch in)from the user and reversing it.The machine will sense, search for the input and read the position by lateral movement it reverses it.This shall continue until the user gives the input.The machine continues reversing until all the given inputs are brought in equilibrium."
+"Design an innovative useless machine as an entertainment source in a company workplace which should be aesthetic, user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to function with one user at a time.The size of the machine should be around 210 X 297 mm(A4 SIZE). Its functioning time should be minimum 3 hours.It will reduce the stress as there will be more interaction i.e by taking the input(rotating wheel,button press,toggle switch in)from the user and reversing it.The machine will sense, search for the input and by lateral movement of the switch strip the input switch reaches the position of the arm and the arm reverses it.This shall continue until the user gives the input.The machine continues reversing until all the given inputs are brought in equilibrium."
 
 # LIST OF FUNCTIONS
 1.For one input it reverses the given input.
@@ -9,7 +9,7 @@
  
 3.Searches for the input position.
 
-4.By lateral movement it goes to the given position and by vertical movement reverses it.
+4.By lateral movement of the switch strip it goes to the arm position and by vertical movement of arm reverses it.
 
 5.This loop continues until the user gives the input.
 
@@ -22,7 +22,8 @@
 
 ***
 # GLASS BOX REPRESENTATION
-![screenshot 192](https://user-images.githubusercontent.com/46927906/52916181-4b6e9400-3302-11e9-8fdd-fedb86991946.png)
+
+![screenshot 198](https://user-images.githubusercontent.com/46927906/53044041-ec4e8200-34af-11e9-9ce3-653e34448a3e.png)
 
 ***
 # USER SYSTEM INTERACTION
@@ -39,7 +40,8 @@ USER |SYSTEM INTERACTION
 
 ***
 # FUNCTIONAL TREE
-![screenshot 193](https://user-images.githubusercontent.com/46927906/52916254-04cd6980-3303-11e9-91bd-497847b8fbc9.png)
+![screenshot 199](https://user-images.githubusercontent.com/46927906/53044045-ee184580-34af-11e9-92fd-b5109068da5b.png)
+
 
 ***
 # MORPHOLOGICAL CHART
