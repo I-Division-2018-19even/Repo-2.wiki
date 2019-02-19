@@ -103,17 +103,25 @@ Mobility|0|0|0|0|0|-|0
 ***
 
 # LIST OF FUNCTIONS
-1.For one input(WHEEL,BUTTON,TOGGLE) it reverses the given input.
+1.For one input it reverses the given input.
 
-2.The machine senses and searches for the input position and by lateral movement it rotates the wheel in anticlockwise,for the button it presses in, for the toggle it retraces.
+2.The machine senses.
+ 
+3.Searches for the input position.
 
-3.This loop continues until the user gives the input.
+4.By lateral movement of the switch strip it goes to the arm position and by vertical movement of arm reverses it.
 
-4.The machine continues reversing until all the given inputs are brought in equilibrium.
+5.This loop continues until the user gives the input.
+
+6.The machine continues reversing until all the given inputs are brought in equilibrium.
+
 
 ## PROBLEM DEFINITION VERSION 1.3
 
-"Design an innovative useless machine as an entertainment source in a company workplace which should be aesthetic, user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to function with one user at a time.The size of the machine should be around 210 X 297 mm(A4 SIZE). Its functioning time should be minimum 3 hours.It will reduce the stress as there will be more interaction i.e by taking the input from the user and reversing it.The machine will search for the input toggle and by lateral movement it reverses it.This loop shall continue until the user gives the input.The machine continues reversing until all the given toggle inputs are brought in equilibrium."
+"Design an innovative useless machine as an entertainment source in a company workplace which should be aesthetic, user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to function with one user at a time.The size of the machine should be around 210 X 297 mm(A4 SIZE). Its functioning time should be minimum 3 hours.It will reduce the stress as there will be more interaction i.e by taking the input from the user and reversing it.The machine will sense, search for the input and by lateral movement of the switch strip the input switch reaches the position of the arm and the arm reverses it.This shall continue until the user gives the input.The machine continues reversing until all the given inputs are brought in equilibrium."
+
+
+
 
 
 
