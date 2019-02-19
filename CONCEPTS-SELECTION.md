@@ -58,7 +58,7 @@ DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 -|-|-|-
 3|ENTERTAINMENT|-|As it constists of pushing the switch in
- **|SAFETY|0|Safety factor is same as compared todatum
+ **|SAFETY|0|Safety factor is same as compared to datum
  **|AFFORDABLE|+|As it consists of only small toggle
  **|AESTHETIC|-|As it has simple toggle with no colour,shape aspects compared to datum 
  **|USER FRIENDLY|0|Same as datum
