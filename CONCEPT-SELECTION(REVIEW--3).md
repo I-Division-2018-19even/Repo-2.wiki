@@ -76,8 +76,12 @@ DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 ***
 
 # SELECTED DESIGN
-![screenshot 195](https://user-images.githubusercontent.com/46927906/52944520-8f5ea900-3395-11e9-9418-32ec9e81792b.png)
 
+![screenshot 201](https://user-images.githubusercontent.com/46927906/53064597-69005100-34ee-11e9-9315-f16768d5e029.png)
+![screenshot 203](https://user-images.githubusercontent.com/46927906/53064599-6998e780-34ee-11e9-9d6b-5726ed0d70c8.png)
+
+![screenshot 200](https://user-images.githubusercontent.com/46927906/53064601-6998e780-34ee-11e9-8058-aeacc68a5637.png)
+![screenshot 202](https://user-images.githubusercontent.com/46927906/53064598-6998e780-34ee-11e9-851a-c859086565a8.png)
 
 
 ***
