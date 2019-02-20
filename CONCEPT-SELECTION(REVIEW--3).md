@@ -29,6 +29,7 @@ USER FRIENDLY|4|+|Datum|0|1
 TOTAL| |10|0|-8|-19
 
 The best concept selected is **Design idea 1**
+![screenshot 201](https://user-images.githubusercontent.com/46927906/53064597-69005100-34ee-11e9-9315-f16768d5e029.png)
 
 ***
 
