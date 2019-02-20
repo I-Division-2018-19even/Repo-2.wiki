@@ -51,7 +51,7 @@ USER |SYSTEM INTERACTION
 ![screenshot 187](https://user-images.githubusercontent.com/46927906/52687481-1f58b900-2f78-11e9-963b-f56cc3c4581a.png)
 
 # DESIGNS
-![screenshot 203](https://user-images.githubusercontent.com/46927906/53064599-6998e780-34ee-11e9-9d6b-5726ed0d70c8.png)
+![screenshot 201](https://user-images.githubusercontent.com/46927906/53064597-69005100-34ee-11e9-9315-f16768d5e029.png)
 ![screenshot 203](https://user-images.githubusercontent.com/46927906/53064599-6998e780-34ee-11e9-9d6b-5726ed0d70c8.png)
 
 ![screenshot 200](https://user-images.githubusercontent.com/46927906/53064601-6998e780-34ee-11e9-8058-aeacc68a5637.png)
