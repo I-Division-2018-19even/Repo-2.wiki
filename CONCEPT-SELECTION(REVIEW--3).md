@@ -19,14 +19,14 @@ USER FRIENDLY|4
 
 OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4
 -|-|-|-|-|-
-ENTERTAINMENT|9|+|Datum|-|0
-SAFETY|8|-|Datum|0|--
-AFFORDABLE|7|-|Datum|+|--
-AESTHETIC|6|++|Datum|-|0
-USER FRIENDLY|4|+|Datum|0|-
-+SCORE| |25|0 | 7|0
--SCORE| |15|0|15|34 
-TOTAL| |10|0|-8|-34
+ENTERTAINMENT|9|+|Datum|-|--
+SAFETY|8|-|Datum|0|0
+AFFORDABLE|7|-|Datum|+|1
+AESTHETIC|6|++|Datum|-|--
+USER FRIENDLY|4|+|Datum|0|1
++SCORE| |25|0 | 7|11
+-SCORE| |15|0|15|30
+TOTAL| |10|0|-8|-19
 
 The best concept selected is **Design idea 1**
 
@@ -67,12 +67,11 @@ DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 
 DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 -|-|-|-
-4|ENTERTAINMENT|0|No additional entertainment because of the presence of scorpion arm
- **|SAFETY|--|As scorpion arm has more complexity
-** |AFFORDABLE|--|As scorpion arm has more complexity and hence more the cost
- **|AESTHETIC|0|As the arm is present inside the system which makes no difference for the outer look
- **|USER FRIENDLY|-|It requires more time and power to do the same work when compared to datum
-
+4|ENTERTAINMENT|--|No additional entertainment because of the presence of single input switch
+ **|SAFETY|0|As the safety aspects is same as datum
+** |AFFORDABLE|+|Because of the presence of the single switch
+ **|AESTHETIC|--|Because of the presence of the single switch
+ **|USER FRIENDLY|1|It requires only one input switch
 
 ***
 
