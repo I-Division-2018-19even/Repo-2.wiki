@@ -109,7 +109,7 @@ Mobility|0|0|0|0|0|-|0
  
 3.Searches for the input position.
 
-4.By lateral movement of the switch strip it goes to the arm position and by vertical movement of arm reverses it.
+4.By lateral movement of the switch strip it goes to the arm position and by vertical movement of arm , the arm reverses it.
 
 5.This loop continues until the user gives the input.
 
