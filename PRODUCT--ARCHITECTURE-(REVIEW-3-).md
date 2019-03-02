@@ -74,7 +74,7 @@ SPATIAL INTERACTION|0|0
 **EXPLANATION**:A) As there is no transmission of energy from entertainment unit to switching unit  and to the reversing input unit 
 
 B)But there are signals to be transmitted Between sub system 1 and sub system 3 there is interaction of data because as the user inputs the switch the corresponding LED glows.
-Between sub system 2 and sub system 3 there is interaction of data because as the arm reverses the input switch the corresponding LED light turns off.
+Between sub system 2 and sub system 3 there is interaction of data because as the arm reverses the input switch then the corresponding LED light turns off.
 
 C)There is no interaction of material between any sub system
 
