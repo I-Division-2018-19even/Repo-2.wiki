@@ -33,6 +33,7 @@ DATA INTERACTION|1|1
 MATERIAL INTERACTION|0|0
 SPATIAL INTERACTION|0|0
 
+
 **EXPLANATION**:A) As there is no transmission of energy from switching unit to the reversing input unit .
 
 B) But there are signals to be transmitted from sub system 1 to sub system 2 i.e the lateral movement of switch strip starts after sensing the input and the switch to be reversed reaches the position where the arm is located and then the arm projects out and reverses the switch. 
