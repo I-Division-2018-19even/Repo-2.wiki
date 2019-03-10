@@ -1,7 +1,7 @@
-Electronic Circuit Diagram of the Subsystems
+# ****Electronic Circuit Diagram of the Subsystems****
 
 
-Sub System-1
+## Sub System 1-Switching Subsystem
 
 
 ![Screenshot (222)](https://user-images.githubusercontent.com/46927906/54084534-0addc580-4358-11e9-87cb-fcf58bd8a41d.png)
@@ -11,7 +11,7 @@ https://www.circuito.io/app?components=9442,11061,305155,305155,305155,305155,30
 
 ***
 
-Sub system-2
+## Sub system 2-Reversing the input subsystem
 
 
 ![Screenshot (219)](https://user-images.githubusercontent.com/46927906/54084561-306acf00-4358-11e9-95e2-c27170e580b9.png)
@@ -23,7 +23,7 @@ https://www.circuito.io/app?components=9239,9442,11061,2345678,2345678
 
 ***
 
-Sub system-3
+## Sub system 3-Entertainment subsystem
 
 
 ![Screenshot (218)](https://user-images.githubusercontent.com/46927906/54084572-53957e80-4358-11e9-93c0-30918c81fe07.png)
