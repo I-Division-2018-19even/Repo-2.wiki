@@ -3,11 +3,10 @@
 
 ## Sub System 1-Switching Subsystem
 
+![Screenshot (228)](https://user-images.githubusercontent.com/46927906/54244553-29f47700-4553-11e9-92d8-8529030f41fa.png)
 
-![Screenshot (222)](https://user-images.githubusercontent.com/46927906/54084534-0addc580-4358-11e9-87cb-fcf58bd8a41d.png)
+Circuitlink: https://www.circuito.io/app?components=9239,9442,11061,305155,305155,305155,305155,305155
 
-
-Circuit link: https://www.circuito.io/app?components=9442,11061,305155,305155,305155,305155,305155,7654321
 
 ***
 
@@ -39,7 +38,8 @@ Circuit link: https://www.circuito.io/app?components=97,10218,11061,197253,85586
 ## Sub System 1-Switching Subsystem
 
 
-![Screenshot (225)](https://user-images.githubusercontent.com/46927906/54088347-3de97e80-4383-11e9-9d3b-d9bd4256ad81.png)
+
+![Screenshot (230)](https://user-images.githubusercontent.com/46927906/54244935-cf5c1a80-4554-11e9-8c79-9c5c6a47b7e3.png)
 
 
 ***
@@ -47,7 +47,8 @@ Circuit link: https://www.circuito.io/app?components=97,10218,11061,197253,85586
 
 ## Sub system 2-Reversing the input subsystem
 
-![Screenshot (226)](https://user-images.githubusercontent.com/46927906/54088350-404bd880-4383-11e9-8e7a-563c28f43acb.png)
+
+![Screenshot (229)](https://user-images.githubusercontent.com/46927906/54244932-ce2aed80-4554-11e9-86c9-a5486ed4b03c.png)
 
 
 ***
