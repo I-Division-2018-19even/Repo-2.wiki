@@ -37,9 +37,8 @@ Circuit link: https://www.circuito.io/app?components=97,10218,11061,197253,85586
 
 ## Sub System 1-Switching Subsystem
 
+![Screenshot (231)](https://user-images.githubusercontent.com/46927906/54351564-c3b44500-4675-11e9-84ae-348ef79c3ff0.png)
 
-
-![Screenshot (230)](https://user-images.githubusercontent.com/46927906/54244935-cf5c1a80-4554-11e9-8c79-9c5c6a47b7e3.png)
 
 
 ***
@@ -47,15 +46,14 @@ Circuit link: https://www.circuito.io/app?components=97,10218,11061,197253,85586
 
 ## Sub system 2-Reversing the input subsystem
 
+![Screenshot (232)](https://user-images.githubusercontent.com/46927906/54351567-c44cdb80-4675-11e9-856a-4e09109b96ac.png)
 
-![Screenshot (229)](https://user-images.githubusercontent.com/46927906/54244932-ce2aed80-4554-11e9-86c9-a5486ed4b03c.png)
 
 
 ***
 
 ## Sub system 3-Entertainment subsystem
 
-
-![Screenshot (227)](https://user-images.githubusercontent.com/46927906/54088351-42ae3280-4383-11e9-8343-654c84e945ad.png)
-
+![Screenshot (233)](https://user-images.githubusercontent.com/46927906/54351570-c4e57200-4675-11e9-9bf5-1e8288691ca8.png)
 ***
+
