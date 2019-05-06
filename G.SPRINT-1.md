@@ -1,4 +1,11 @@
 # Builiding phase
+## FABRICATION PLAN
+Parts of the sprint|Fabrication
+-|-
+1.Rack| plastic and is of length 38 cm
+2.DC Motors|speed of 100 rpm
+3.M3 BOLTS|length 10.5 cm
+4.wheels|plastic and diameter is 5cm 
 
 # BOM
 ![Screenshot (8)](https://user-images.githubusercontent.com/46933302/57211383-b07e7f80-6ffd-11e9-98ab-36e8508bb646.png)
