@@ -13,7 +13,7 @@ SL.NO|SUBSYSTEMS
 ***
 ***
 # FUNCTIONAL TREE VS COMPONENT HIERARCHY
-![screenshot 197](https://user-images.githubusercontent.com/46927906/53042265-e6ef3880-34ab-11e9-99da-7f72add0ac4f.png)
+![Screenshot (255)](https://user-images.githubusercontent.com/46927906/57211122-c2135780-6ffc-11e9-91db-39045e4d6fba.png)
 
 SL.NO|SUBSYSTEMS|COMPONENT
 -|-|-
