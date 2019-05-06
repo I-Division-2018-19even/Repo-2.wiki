@@ -62,7 +62,6 @@ OBJECTIVES|Entertainment|Affordable|Aesthetic|Portable|User friendly|Mobility|Sc
 Entertainment|-|1|1|1|1|5
 Afordable|0|-|0|0|1|2
 Aesthetic|0|1|-|1|1|4
-
 User friendly|0|1|0|-|1|3
 Mobility|0|0|0|0|-|0
 ***
