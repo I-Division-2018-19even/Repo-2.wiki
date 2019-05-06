@@ -9,7 +9,7 @@ SL.NO|SUBSYSTEMS
 -|-
 1|Switching subsystem
 2|Reversing the input subsystem
-3|Entertainment subsystem
+
 ***
 ***
 # FUNCTIONAL TREE VS COMPONENT HIERARCHY
@@ -17,9 +17,9 @@ SL.NO|SUBSYSTEMS
 
 SL.NO|SUBSYSTEMS|COMPONENT
 -|-|-
-1|Switching subsystem|IR SENSOR, SWITCH STRIP WITH SLIDER
+1|Switching subsystem|IR SENSOR, SWITCH STRIP WITH SLIDER,LED's
 2|Reversing the input subsystem|JOINTED ROBOTIC ARM/HAND
-3|Entertainment subsystem|IR SENSOR, LEDS, SD CARD AND MINISPEAKER
+
 
 ***
 
@@ -27,55 +27,39 @@ SL.NO|SUBSYSTEMS|COMPONENT
 
 # SYSTEM INTERACTION DETAILS TABLE(FOR ALL THE SUBSYSTEMS)
 ## SUB SYSTEM 1
-TYPE OF INTERACTION |SUB SYSTEM 2|SUB SYSTEM 3
--|-|-
-ENERGY INTERACTION|0|0
-DATA INTERACTION|1|1
-MATERIAL INTERACTION|0|0
-SPATIAL INTERACTION|0|0
+TYPE OF INTERACTION |SUB SYSTEM 2|
+-|-|
+ENERGY INTERACTION|0|
+DATA INTERACTION|1|
+MATERIAL INTERACTION|0|
+SPATIAL INTERACTION|0|
 
 
 **EXPLANATION**:A) As there is no transmission of energy from switching unit to the reversing input unit .
 
 B) But there are signals to be transmitted from sub system 1 to sub system 2 i.e the lateral movement of switch strip starts after sensing the input and the switch to be reversed reaches the position where the arm is located and then the arm projects out and reverses the switch. 
-Between sub system 1 and sub system 3 there is interaction of data because as the user inputs the switch the corresponding LED glows.
 
-C) There is no material transfer between any subsystems. 
 
-D)No spatial interactions between the sub systems 1 and 2 because the movement of the switch strip and arm is mechanically independent and also between 1 and 3 there is no spatial interaction.
+C) There is no material transfer between subsystems. 
+
+D)No spatial interactions between the sub systems 1 and 2 because the movement of the switch strip and arm is mechanically independent .
 
 ***
 ## SUB SYSTEM 2
-TYPE OF INTERACTION |SUB SYSTEM 1|SUB SYSTEM 3
--|-|-
-ENERGY INTERACTION|0|0
-DATA INTERACTION|1|1
-MATERIAL INTERACTION|0|0
-SPATIAL INTERACTION|0|0
+TYPE OF INTERACTION |SUB SYSTEM 1|
+-|-|
+ENERGY INTERACTION|0|
+DATA INTERACTION|1|
+MATERIAL INTERACTION|0|
+SPATIAL INTERACTION|0|
 
-**EXPLANATION**:A)As there is no transmission of energy from the reversing input unit to any subsystems 
+**EXPLANATION**:A)As there is no transmission of energy from the reversing input unit to any subsystem 
 
 B)But there are signals to be transmitted from sub system 1 to sub system 2 i.e the lateral movement of switch strip starts after sensing the input and the switch to be reversed reaches the position where the arm is located and then the arm projects out and reverses the switch.
-Between sub system 2 and sub system 3 there is interaction of data because as the arm reverses the input switch the corresponding LED light turns off.
 
-C)  There is no material transfer between any subsystems. 
 
-D) The movement of arm is independent from the components of other subsystems.
+C)  There is no material transfer between other subsystem. 
+
+D) The movement of arm is independent from the components of other subsystem.
 
 ***
-## SUB SYSTEM 3
-TYPE OF INTERACTION |SUB SYSTEM 1|SUB SYSTEM 2
--|-|-
-ENERGY INTERACTION|0|0
-DATA INTERACTION|1|1
-MATERIAL INTERACTION|0|0
-SPATIAL INTERACTION|0|0
-
-**EXPLANATION**:A) As there is no transmission of energy from entertainment unit to switching unit  and to the reversing input unit 
-
-B)But there are signals to be transmitted Between sub system 1 and sub system 3 there is interaction of data because as the user inputs the switch the corresponding LED glows.
-Between sub system 2 and sub system 3 there is interaction of data because as the arm reverses the input switch then the corresponding LED light turns off.
-
-C)There is no interaction of material between any sub system
-
-D)There is no spatial interaction between the subsystems because all the movements are independent of each other.
