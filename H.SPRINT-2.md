@@ -1,5 +1,9 @@
 # Building Phase
 ## Sub system: Arm movement
+# BOM
+![Screenshot (7)](https://user-images.githubusercontent.com/46933302/57211385-b07e7f80-6ffd-11e9-8f66-08000ff83d79.png)
+
+
 # Fabrication Plan
 Parts of the sprints|Fabrication|
 -|-
