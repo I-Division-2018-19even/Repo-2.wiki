@@ -469,6 +469,10 @@ digitalWrite(8,HIGH);
 }
 }
 
+# Images
+![Screenshot (241)](https://user-images.githubusercontent.com/46927906/57210090-fd138c00-6ff8-11e9-93eb-6dfc269d5e4a.png)
+![Screenshot (242)](https://user-images.githubusercontent.com/46927906/57210093-fe44b900-6ff8-11e9-87ee-2ef7f3a86601.png)
+
 Functionality test report
 
 FUNCTION|PLANNED INPUTS|TEST PROCEDURE FOR CHECKING|EXPECTED OUTPUT FOR THE FUNCTION|ACTUAL OUT AFTER FUNCTION|PASS/FAIL 
