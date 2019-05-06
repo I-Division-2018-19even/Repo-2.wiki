@@ -1,5 +1,5 @@
 # PROBLEM DEFINITION
-
+"Design an innovative useless machine as an entertainment source in a company workplace which should be aesthetic, user friendly,affordable as a toy.It's weight should not exceed 4kg. It's cost should not exceed RS.4000.It should be able to function with one user at a time.The size of the machine should be around 2 ft X 2 ft. Its functioning time should be minimum 3 hours.It will reduce the stress as there will be more interaction i.e by taking the input from the user and reversing it.The machine will sense, search for the changed input and by lateral movement of the switch strip the input switch reaches the position of the arm and reverses it.This shall continue until the user gives the input.The machine continues reversing until all the given inputs are brought in equilibrium."
 
 # LIST OF FUNCTIONS
 1.For one input it reverses the given input.
@@ -37,9 +37,8 @@ USER |SYSTEM INTERACTION
 **|READ THE POSITION AND MOVEMENT OF THE SWITCH STRIP
 **|PROTRUSION OF THE ARM
 **|AND RETRACTS(REVERSES) IT
-**|LED LIGHT TURNS OFF
 3.USER TURNS OFF|ALL THE SYSTEMS GET DEACTIVATED
-
+**|LED OFF
 ***
 # FUNCTIONAL TREE
 ![screenshot 199](https://user-images.githubusercontent.com/46927906/53044045-ee184580-34af-11e9-92fd-b5109068da5b.png)
