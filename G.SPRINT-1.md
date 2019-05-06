@@ -1,6 +1,7 @@
 # Builiding phase
 
-
+# BOM
+![Screenshot (8)](https://user-images.githubusercontent.com/46933302/57211383-b07e7f80-6ffd-11e9-98ab-36e8508bb646.png)
 
 Functionality test report
 
