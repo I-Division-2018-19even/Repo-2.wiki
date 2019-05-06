@@ -18,7 +18,7 @@ SL.NO|SUBSYSTEMS
 SL.NO|SUBSYSTEMS|COMPONENT
 -|-|-
 1|Switching subsystem|IR SENSOR, SWITCH STRIP WITH SLIDER,LED's
-2|Reversing the input subsystem|JOINTED ROBOTIC ARM/HAND
+2|Reversing the input subsystem|ARM
 
 
 ***
