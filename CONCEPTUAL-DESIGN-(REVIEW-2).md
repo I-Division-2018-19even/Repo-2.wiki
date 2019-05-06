@@ -1,6 +1,5 @@
 # PROBLEM DEFINITION
 
-"Design an innovative useless machine as an entertainment source in a company workplace which should be aesthetic, user friendly,affordable and portable as an office desk toy.It's weight should not exceed 3kg. It's cost should not exceed RS.4000.It should be able to function with one user at a time.The size of the machine should be around 210 X 297 mm(A4 SIZE). Its functioning time should be minimum 3 hours.It will reduce the stress as there will be more interaction i.e by taking the input(rotating wheel,button press,toggle switch in)from the user and reversing it.The machine will sense, search for the input and by lateral movement of the switch strip the input switch reaches the position of the arm and the arm reverses it.This shall continue until the user gives the input.The machine continues reversing until all the given inputs are brought in equilibrium."
 
 # LIST OF FUNCTIONS
 1.For one input it reverses the given input.
