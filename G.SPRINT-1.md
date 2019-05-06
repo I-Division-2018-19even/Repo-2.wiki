@@ -9,6 +9,11 @@ FUNCTION|PLANNED INPUTS|TEST PROCEDURE FOR CHECKING|EXPECTED OUTPUT FOR THE FUNC
 1|reversing the wheel|wheel strip should move to the equilibrium position|changed input should be infront of the arm|the wheel is in front of the arm|Pass
 2|LED glow|activate the machine|LEDs should glow till the machine is activated|LEDs glowed|Pass
 
+EXPLANATION:A)As there is no transmission of energy from the reversing input unit to any subsystem
+B)But there are signals to be transmitted from sub system 1 to sub system 2 i.e the lateral movement of switch strip starts after sensing the input and the switch to be reversed reaches the position where the arm is located and then the arm projects out and reverses the switch.
+C) There is no material transfer between other subsystem.
+D) The movement of arm is independent from the components of other subsystem
+
 # Images
 
 ![Screenshot (243)](https://user-images.githubusercontent.com/46927906/57210097-013fa980-6ff9-11e9-9e60-572ce6ee2154.png)
