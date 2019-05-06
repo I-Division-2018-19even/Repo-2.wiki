@@ -1,6 +1,5 @@
 # CLUSTERING OF SUB-FUNCTIONS AND FUNCTIONS INTO SUBSYSTEMS IN GLASS BOX/FUNCTION TREE
-![screenshot 196](https://user-images.githubusercontent.com/46927906/53042254-e2c31b00-34ab-11e9-8f1c-c2014b162870.png)
-
+![Screenshot (256)](https://user-images.githubusercontent.com/46927906/57211125-c475b180-6ffc-11e9-975d-fdc55796312f.png)
 ***
 ***
 # IDENTIFIED LIST OF SUBSYSTEMS
