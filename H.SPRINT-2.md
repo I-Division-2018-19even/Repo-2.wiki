@@ -1,5 +1,9 @@
 # Building Phase
 ## Sub system: Arm movement
+# Fabrication Plan
+Parts of the sprints|Fabrication|
+-|-
+1.
 
 Functionality test report
 
