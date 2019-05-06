@@ -30,8 +30,7 @@
 
 ## Sub System 1-Switching Subsystem
 
-![Screenshot (231)](https://user-images.githubusercontent.com/46927906/54351564-c3b44500-4675-11e9-84ae-348ef79c3ff0.png)
-
+![Screenshot (252)](https://user-images.githubusercontent.com/46927906/57208226-588d4c00-6ff0-11e9-8b18-6d6cccf96c8f.png)
 
 
 ***
@@ -39,14 +38,7 @@
 
 ## Sub system 2-Reversing the input subsystem
 
-![Screenshot (232)](https://user-images.githubusercontent.com/46927906/54351567-c44cdb80-4675-11e9-856a-4e09109b96ac.png)
+![Screenshot (253)](https://user-images.githubusercontent.com/46927906/57208227-5a570f80-6ff0-11e9-8bc8-f21e7ad748c8.png)
 
-
-
-***
-
-## Sub system 3-Entertainment subsystem
-
-![Screenshot (233)](https://user-images.githubusercontent.com/46927906/54351570-c4e57200-4675-11e9-9bf5-1e8288691ca8.png)
 ***
 
